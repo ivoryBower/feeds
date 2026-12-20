@@ -1,0 +1,1390 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+<title>zep [Lexaloffle Blog Feed]</title><link>https://www.lexaloffle.com/bbs/?uid=1</link>
+<item>
+            <title>POSTCART Exhibition</title>
+            <description>
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/postcart_invite_spiral.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;The first exhibition of PICO-8 &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&amp;amp;cat=0&amp;amp;postcarts=1&quot;&gt;postcarts&lt;/a&gt; is happening at &lt;a href=&quot;https://www.picopicocafe.com&quot;&gt;Pico Pico Cafe&lt;/a&gt; in Tokyo later this month! Each postcart is displayed as a physical 15x15cm card with the author, title and source code (&amp;lt;= 300 chars of PICO-8 code) on the back. A card reading machine hooked up to a crt tv can be used by guests to view the postcarts in their animated form.&lt;/p&gt;
+&lt;p&gt;We already have over 100 postcarts lined up for the exhibition, including some vintage tweetcarts and rare unposted postcarts. But the more the merrier! If you would like to show something, just check the permission box when &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&amp;amp;cat=0&amp;amp;postcarts=1&quot;&gt;submitting it&lt;/a&gt; &lt;strong&gt;BEFORE THE 15TH OF NOVEMBER&lt;/strong&gt;, although we can probably include some stragglers before the opening on the 20th. I'm also happy to accept URLs via email (e.g. to old tweetcarts or personal webpages where src is visible) if you prefer: hey at lexaloffle dot come with &amp;quot;postcart&amp;quot; somewhere in the subject field.&lt;/p&gt;
+&lt;p&gt;For more details and an opening schedule for those who happen to be in Tokyo:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.picopicocafe.com/postcart/index_en.html&quot;&gt;https://www.picopicocafe.com/postcart/index_en.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.picopicocafe.com/postcart/index_en.html&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/postcart_invite_v2.png&quot; alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=160378</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=160378</guid>
+	<pubDate>Sun, 08 Nov 2026 09:13:29 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Digable Planetoids (PICO-1k Jam)</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=196715#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_digable_planetoids-0.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=196715#p&quot;&gt;
+			Digable Planetoids (PICO-1k Jam)&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=196715#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;Another autumn, another &lt;a href=&quot;https://itch.io/jam/pico-1k-2026&quot;&gt;PICO-1k Jam&lt;/a&gt;. I love this jam so much ~ the 1024 byte .p8.rom size limit hits a sweet spot where every little design and code choice carries so much weight, and you end up with so many overlapping meanings, but still with a sense of broad possibility. For me the jam is like a tiny hyper PICO-8 inside PICO-8 that always carries me along to new places. Thanks &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=13822&quot;&gt; @Liquidream&lt;/a&gt; for hosting and greetings to everyone taking part! You can find entries on the jam's &lt;a href=&quot;https://itch.io/jam/pico-1k-2026/entries&quot;&gt;itch page&lt;/a&gt; or on the BBS via the &lt;a href=&quot;https://www.lexaloffle.com/bbs/#sub=0&amp;amp;orderby=ts&amp;amp;tag=pico1k&amp;amp;search=t:100&quot;&gt;pico1k tag&lt;/a&gt;. And if you'd like to join, there is still just under a week left of September!&lt;/p&gt;
+&lt;h2&gt;Instructions&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;CTRL-R to restart (or ENTER to select reset from the pause menu)&lt;/li&gt;
+&lt;li&gt;[O] (Z/C) to jump and use jetpack&lt;/li&gt;
+&lt;li&gt;[X] to dig (LEFT and RIGHT while standing only!)&lt;/li&gt;
+&lt;li&gt;[X] + [DOWN] to drop an explosive (falls through topsoil)&lt;/li&gt;
+&lt;li&gt;Collect power gems for score (and +3 pixels of energy!)&lt;/li&gt;
+&lt;li&gt;Watch out for: falling sand, lava, and depleted energy&lt;/li&gt;
+&lt;li&gt;Fly up to warp to a new planet at any time.&lt;/li&gt;
+&lt;li&gt;There is no win state; perish with the glory of many gems collected.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It's up to you to decide if each gem is worth trying to collect, if each nook of a cave is worth exploring, and when it is worth flying up to warp to a new planet. Using the jetpack and digging use energy at the same rate (around 1 pixel of energy per second), and dropping explosives costs half a pixel of energy each. Running out of energy means instant doom and is a dishonorable way to die, comparable to falling into a tiny pool of lava. Good luck!&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/planetoids_6.gif&quot; alt=&quot;&quot; /&gt;
+&lt;h2&gt;How it Works&lt;/h2&gt;
+&lt;p&gt;// note: click &amp;quot;Code ▽&amp;quot; under the playable cartridge above to view commented src code!&lt;/p&gt;
+&lt;p&gt;This jam I wanted to see how far I could get with a procedurally generated world. In the past I've experimented with hand-designed coarse structures that are embellished with hard-coded details (&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=98017&quot;&gt;Squiddy&lt;/a&gt;) and also using P8SCII for finer control over single tiles (&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=bnl&quot;&gt;Blue and Lefty&lt;/a&gt;). The problem with forgoing hand-designed elements with such a small code size is that it is very easy to end up with &lt;a href=&quot;https://emshort.blog/2016/09/21/bowls-of-oatmeal-and-text-generation/&quot;&gt;10000 bowls of oatmeal&lt;/a&gt;. You really want generated structures to have a &lt;a href=&quot;https://en.wikipedia.org/wiki/Visual_hierarchy&quot;&gt;visual hierarchy&lt;/a&gt;, to play different roles at different scales, and for those structures to meaningfully interact with the game rules.&lt;/p&gt;
+&lt;h3&gt;World Generation&lt;/h3&gt;
+&lt;p&gt;The key discovery I made for this to happen in 1k was that the generation and world simulation could be closely intertwined. All of the world state (apart from the player) is encoded as pixel data in the spritesheet; things like falling explosives and blast sparkles along with the more obvious falling sand and lava, are all driven by tile-based rules (a variety of &lt;a href=&quot;https://en.wikipedia.org/wiki/Cellular_automaton&quot;&gt;Cellular Automata&lt;/a&gt;). So the world generation is a combination of two passes: an initial state that the player never actually sees, and the result of running the core game rules (sand piles up, lava-falls and rivers form).&lt;/p&gt;
+&lt;p&gt;The world is generated by starting with horizontal bands of the desired tile indexes (with a layer of zero for caves), and then distorting them by drawing many circles using the colour at the center of the circle before it is drawn. Finally, pockets of sand and lava are added along with the collectable power gems. The sand is index 7 (white) and lava is index 3 (green):&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/dpl_dev_1.png&quot; alt=&quot;&quot; /&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/dpl_dev_2.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;The size of circles drawn, and the number of circles can be used to control the general lumpiness and scale of distortion. Both of these factors are derived from the planet seed sd:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;-- ye olde tweetcart decay effect
+for i=1,sd do
+   x,y=rnd(128),33+rnd(88)
+   c(x,y,y/(18+sd%18),pget(x,y))
+end&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;After the planet finishes generating you can see the lava and sand (near the player x position) forming piles and rivers. The indexes of the three special tiles (1 gems, 3 lava, 7 sand) are chosen to correspond with the desired range of pocket sizes, and so that pass is simply:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;for x=2,222 do -- range chosen to compress well
+    k=rnd{1,3,7} -- gem,lava,sand
+    circfill(x,120-rnd(7)^2,rnd(k),k)  --  rnd(7)^2 to spawn mostly deeper
+end&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;The first row of sprites is used as graphics, and the rest of it as 4-bit tile indexes into that row (the map memory is not used at all). This allows using gfx operations like circfill() to draw the world, P8SCII to generate the sprite gfx, and then memcpy()ing from 0x6000 (display) to 0x0 (spritesheet) once each time a planet is entered. This means that if flying up to new planets is disabled, you can jetpack up and fly around the spritesheet:&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/dpl_fly_up_0.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;I was unable to hide the few frames of world generation drawn to the screen without spending many compressed bytes, so leaned into it and treated it as an inter-planet warp effect. It is still quite jarring, but it helped to design the starting sound to complement that, and to throw the player into the world with a large dx,dy (starting values that also compressed better, as it turned out).&lt;/p&gt;
+&lt;h3&gt;Sprite Generation&lt;/h3&gt;
+&lt;p&gt;The gfx is drawn using P8SCII print statements, with the starting warp sound tacked on to the end with the \a control character:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;?&amp;quot;c0-b  a◆●\#89-_\-hb\#02o&amp;quot;..sub(sd,1,3)..&amp;quot;,'d\#3o!&amp;quot;..sub(sd,-2)..&amp;quot;ˇ\#42-o.`\#f9▒\#6d◝◜◝░a-o\#0░░\0&amp;quot;
+?&amp;quot;\|je|\-f|\-h,\|j|js0hg9\*2:0000000303030000gc\*2:3c3e3e3e3c3c0000gdod6b - -\ax6[cegb]&amp;lt;cegb]&amp;lt;cegb&amp;quot;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/dpl_ss.png&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;The display colour for 10 (yellow) is updated every frame to a rainbow cycle, and colours 3 (topsoil) and 11 (background) are also remapped based on the planet seed.&lt;/p&gt;
+&lt;p&gt;The planet seed is always in the range 11111..32222 and is used to define (among other things) both the background tile (4) and topsoil texture (5) using &lt;a href=&quot;https://www.lexaloffle.com/dl/docs/pico-8_manual.html#P8SCII_Outlines&quot;&gt;outline bitfields&lt;/a&gt;. The sub() function is grabbing the first 3 character, and last 2 character for background and topsoil tiles respectively. The background tile colours should always be quite dark, so the range of the seed is chosen so that the first character is always either 1 (blue) or 2 (dark purple), and occasionally 3 (dark green). This also fits nicely into the signed int16 range (maximum: 32767).&lt;/p&gt;
+&lt;p&gt;Hold up... what's going on with this guy's long leg?&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/longleg.png&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;The legs are made out of a comma and pipe | characters hidden by the body. But in the last frame, the body does not hide the top half of the |, so I shifted it two pixels down and it gets clipped out by spr().&lt;/p&gt;
+&lt;h3&gt;Automaton Rules&lt;/h3&gt;
+&lt;p&gt;The rules are applied to 25% of tiles near the player each frame, so each visible tile updates at ~7.5 frames per second:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;blast sparkles disappear&lt;/li&gt;
+&lt;li&gt;lava, sand, and explosives fall into empty tiles (value &amp;lt; 6)&lt;/li&gt;
+&lt;li&gt;lava that is on a solid tile can randomly pool sideways into empty tiles&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;To create explosions, the spritesheet is copied to the screen, 3 black circles are drawn (at -128, +0, +128 to handle the world looping), and then copied back to the spritesheet. The frame is then skipped and redrawn to avoid showing any of that process during play.&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;for x=-22,22 do
+-- (draw tiles here)
+x=(x+px)&amp;amp;127 -- new local copy x in looped world space
+for y=12+tt%4,120,4 do
+    if(sget(x,y)&amp;gt;11)sset(x,y,0) -- 12 blast sparkles
+    -- 2 bomb 3 lava 7 sand
+    --&amp;gt; check of tiles is in this set using bits 0b10001100 (140)
+    b1=sget(x,y)
+    if(1&amp;lt;&amp;lt;b1)&amp;amp;140&amp;gt;0 then
+        if sget(x,y+1)&amp;lt;6 then
+            -- empty space or lava below -&amp;gt; fall
+            sset(x,y+1,b1)
+            sset(x,y,0)
+        elseif b1&amp;lt;3 then
+            -- explosive moving in to a solid tile
+            memcpy(0x6000,0,0x2000)
+            c(x,y,3,12)
+            c(x+128,y,3,12) 
+            c(x-128,y,3,12) 
+            memcpy(0,0x6000,0x2000)
+            ?&amp;quot;\as▥i6x5[a&amp;quot;
+            goto _ 
+        elseif b1&amp;lt;4 then
+            -- lava: pool sideways
+            x2=(x-1+rnd(3))%128
+            if(sget(x2,y)&amp;lt;4)sset(x2,y,b1)
+        end
+    end
+end
+end&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;h3&gt;Platformer Physics&lt;/h3&gt;
+&lt;p&gt;Very tiny but serviceable platformer logic following ideas from Blue and Lefty and other previous pico-1k games. The ? print statements are for playing sounds with P8SCII commands:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;-- move horizontally
+x1 = (px + dx) % 128 -- candidate x in looping world
+-- move to x1 if not solid at top and bottom of player
+if (sget(x1, py) | sget(x1, py+.75) &amp;lt; 5) px = x1 
+
+-- move vertically
+if(jj &amp;gt; 0) then -- jumping / falling 
+    py += dy -- speculative; if hit solid, roll back
+    if(sget(px, py) &amp;gt; 4) py-=dy dy=0 py\=1  --  indexes more than 4 are all solid; roll back and snap to top.
+    if(sget(px, py+1) &amp;gt; 4) jj=0 py\=1 ?&amp;quot;\as2[[[g&amp;quot;   -- land on something solid
+else
+    if (sget(px, py+1) &amp;lt; 5) jj=1 dy=0  -- start falling when there is nothing solid below feet
+    if (btn(4)) dy=-.6 jj=1 ?&amp;quot;\as2[[ga&amp;quot; -- jump
+end&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;Finally, the resulting p8.rom cartride bytes in xxd -p format, after being minified and compressed with &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=29645&quot;&gt; @thisismypassword&lt;/a&gt;'s &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=48591&quot;&gt;Shrinko-8&lt;/a&gt;:&lt;br /&gt;
+&lt;div&gt;&lt;div&gt;&lt;input type=&quot;button&quot; value=&quot; Show &quot; onClick=&quot;if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';		this.innerText = ''; this.value = ' Hide '; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = ' Show '; }&quot;&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;display: none;&quot;&gt;&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;00707861064b040017af1f5cdc7fd03541734571f4e94f905cde9c1fdc149c5e
+042f9047771c727c7f8f418ec95fe0faf024a794c79db23732935c74fd2dc1f0
+c8fbbccbe471d55eb938fa00755de6e546b5397157f00aef900eedcdee15b78d
+95411a5dd6cf4d84030357197b67c337afd45d27171065f91b54e3f5d8a34417
+4603dfc3f750bc4cb4ea896e2f0a5e21593a653a39e321d223de647824498617
+c3b0da4b86f3a62b56e3a54316ab3342838d3ac800be38c03745514c3828490a
+5f8e658bc9dcf401a34571ca83540f91c61be54b5ceb72cc0d2a9d1c3b37b2ef
+930312e182c99543569a53b682324cd2a132bce59a5b56cee8e33638a6778cd1
+f692e4d6816a236d077ab9b0ac5d6ac4022e68e656d452b2f696381b0894939a
+a059d93046550e346537915f1a79e39e66e3394c536b08a92de90e0a0cf44a02
+efa123f226420afdd6a34c0c488f4cedaa8954e973b4a551da2849448b662e58
+bb7727530b132d0956ce49ea64a189a4851e64a5581e7a130193f0e691f5b46e
+4f585919cefa62a3e88bd5e28862b8b862b69f8a2c500f24030ebd21a88b60ba
+3c60b4991c995bd95e19dfe8f240c660636b61646a745100a1901a1133a85ccf
+a22a848c86462a050525a3d536ba79291cbea59aee6b8d80a659eb2a8da0b6ae
+17b406028d8089d19d85461225de9e9c5259699bc1b1be9fa8dab46f2706d299
+1933e55d6e965ad928dd100b54601cc917eb019d94854251a02b05059b22bf5a
+bb6024309b3ec10193b5b5c36e70e484201b6aeab5b8900deabcbb50e5e58636
+49efd78158465c4383512217d06483ab4b32ab226bb9cc5a2114d494b1956a4d
+08bb67c9eed168ff8eb9e18cfcad86268e18bfe3a0726e7862bcd8da2b148705
+4e9e64514444616a672e989413903c8d740dc616a5cabca05a10eba5787473a9
+dcf2895cc0dcecfa6ab4b43a39649724bd6a57cc29996f0521e667076a758676
+66b19c88ab3277c9902a41beb9954e5c512d06d5e2d2397da622b03434b0910d
+775a0c678ca54a2e520cd5d240994809347a525b7351b4dfccd5622163895cc0
+8e9a485a0a40b49e9af0cc80e72ce194bdbd81c9f591fdf9b016375f256e30e3
+d466717179642549cab6d411886b09a7b5b61a947feee45f16ca6cd333d95673
+81bc88b7355edc911a4f7245d760717a724969a5d709a7cc40558e6908449247
+a392124dab8aa6b4d42f8c2957e58a2e526245d9ca9b69ac0c4862ecac4532c3
+fd6a26cb74532d54ac1550148156652c32755add2c744d23bc022d4126111592
+e6b8616fab576ed9ddbc6178463458a66235d325e996f4c496e43126bac805fd
+6219ce0a18acce4e6cf59b26b8628d7a029bdd6dcd82e3e6c2606d7ac601d343
+0bc1e0e6013818a2696188a170a9c0bfa0c97b32fda1d9b1bd604c97aa95a704&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/p&gt;
+&lt;p&gt;// pico-1k entry page on itch: &lt;a href=&quot;https://itch.io/jam/pico-1k-2026/rate/5047251&quot;&gt;https://itch.io/jam/pico-1k-2026/rate/5047251&lt;/a&gt;&lt;/p&gt;
+&lt;h1&gt;Lexaloffle News&lt;/h1&gt;
+&lt;p&gt;My blog feed has been mostly just jam games lately, so here is a quick rundown of things going on behind the scenes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.picotron.net&quot;&gt;Picotron&lt;/a&gt; is going into beta at 0.3.1 later this year, and finally get its own BBS announcement post! (but I have also been detailing various Picotron developments on &lt;a href=&quot;https://bsky.app/profile/lexaloffle.bsky.social/post/3mtwdjaqk422p&quot;&gt;bsky&lt;/a&gt; and &lt;a href=&quot;https://mastodon.social/@zep/media&quot;&gt;mastodon&lt;/a&gt;). 0.3.1 includes scoresub() improvements, websockets support and extra math functionality for supporting 3d renderers written in userland.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.doodlemud.com&quot;&gt;Doodlemud&lt;/a&gt; is returning as a Picotron cartridge (it started as a javascript thing before Picotron existed) for stress-testing scoresub() and the more general &lt;a href=&quot;https://www.lexaloffle.com/lxo.php&quot;&gt;LXO&lt;/a&gt; (&amp;quot;Lexaloffle Online&amp;quot;) system that will be eventually be rolled out to PICO-8 and Voxatron. You can read more about LXO &lt;a href=&quot;https://www.lexaloffle.com/lxo.php&quot;&gt;here&lt;/a&gt;, and there is a twitch stream of a talk I did last week at Tokyo Indies that goes a bit into scoresub(): &lt;a href=&quot;https://www.twitch.tv/videos/2878326421&quot;&gt;https://www.twitch.tv/videos/2878326421&lt;/a&gt; . There's also a nice talk at the end by Shoma on &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=189706&quot;&gt;Carrot Kingdom&lt;/a&gt; and its WIP Picotron edition.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Earlier this year I released &lt;a href=&quot;https://www.lexaloffle.com/pico-8.php?page=p8rt_ios&quot;&gt;p8rt_ios&lt;/a&gt;, which is a wasm module that can be used to create iOS companion apps like &lt;a href=&quot;https://apps.apple.com/is/app/pocket8/id6758171942&quot;&gt;Pocket8&lt;/a&gt; and &lt;a href=&quot;https://apps.apple.com/is/app/p8launcher/id6786782505&quot;&gt;P8Launcher&lt;/a&gt;. I'm also working on a .apk build targeted at playing carts on android handhelds, and later my own companion app for Android. For now there is also: &lt;a href=&quot;https://github.com/Macs75/pico8-android&quot;&gt;Macs75/pico8-android&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;We will be at &lt;a href=&quot;https://pixelartpark.com/en/events/pap9/&quot;&gt;Pixel Art Park&lt;/a&gt; in Yokohama 2026-10-11 (as &lt;a href=&quot;https://www.picopicocafe.com&quot;&gt;Pico Pico Cafe&lt;/a&gt;) selling miscellaneous rare Lexaloffle merch including machine-embroidered jelpi socks :3&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;The first &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&amp;amp;cat=0&amp;amp;postcarts=1&quot;&gt;postcart&lt;/a&gt; exhibition is happening at &lt;a href=&quot;https://www.picopicocafe.com&quot;&gt;Pico Pico Cafe&lt;/a&gt; during the last week of November! There will be a separate announcement and call for &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&amp;amp;cat=0&amp;amp;postcarts=1&quot;&gt;postcarts&lt;/a&gt;, each of which will be viewable both in their regular animated form and as printed postcard-sized stills with their source code on the back.&lt;/li&gt;
+&lt;/ul&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=159445</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=159445</guid>
+	<pubDate>Thu, 24 Sep 2026 14:01:00 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>The Chat</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=194820#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico64_thechat-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=194820#p&quot;&gt;
+			thechat&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=194820#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;This is a local 2-player game. Stop talking (in the real world) and have a nice chat unencumbered by the meaning of real words. Use the keyboard (cursors / wasd) or two controllers.&lt;/p&gt;
+&lt;p&gt;Made for &lt;a href=&quot;https://itch.io/jam/picojam26&quot;&gt;PICOJAM 2026&lt;/a&gt;, which is a small in-person jam held at Pico Pico Cafe in Tokyo, organised by &lt;a href=&quot;https://illuminesce.itch.io/&quot;&gt;illuminesce&lt;/a&gt;. There were some lovely entries this year that you can find on the &lt;a href=&quot;https://www.lexaloffle.com/bbs/#sub=0&amp;amp;orderby=ts&amp;amp;search=picojam26&quot;&gt;BBS&lt;/a&gt; and on the &lt;a href=&quot;https://itch.io/jam/picojam26/entries&quot;&gt;itch jam page&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The theme was &amp;quot;ま&amp;quot;, which could mean a bunch of different things but most entries took it to mean &amp;quot;negatve space&amp;quot;, or the space between things. In my case, I'm interested in the space between words and gestures that can carry just as much weight as more active parts of a conversation. In this post-jam version I added a zoned out / tired expression that can be used when the conversation partner is talking too much.&lt;/p&gt;
+&lt;h2&gt;More PICOJAM26 Games&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://uchuzine.itch.io/manhole-brushers&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/manhole.png&quot; alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://hikokyoujurou.itch.io/duel-pico&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/thegoodthebad.png&quot; alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://mabbees.itch.io/maho-tofu&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/tofu.png&quot; alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://donutshunter.itch.io/gestalt-ma&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/mamimumemo.png&quot; alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://kenta-saito.itch.io/dit-dit-dah&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/dit.png&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://illuminesce.itch.io/derpy-derby&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;https://media.lexaloffle.com/1/derpy.png&quot; width=320 height=180 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=158750</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=158750</guid>
+	<pubDate>Mon, 17 Aug 2026 05:28:38 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>holoduck</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=188172#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico64_holoduck-0.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=188172#p&quot;&gt;
+			holoduck&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=188172#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;A 48h puzzle game for Ludum Dare #59 // &lt;a href=&quot;https://ldjam.com/events/ludum-dare/59/$429972&quot;&gt;compo page&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Controls: cursors to move / x to restart&lt;br /&gt;
+You must maintain contact with at least one relay, otherwise holoduck will fade out&lt;br /&gt;
+Press Enter to open the pause menu (restart room / restart game)&lt;/p&gt;
+&lt;p&gt;Good luck holoduck!&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=156347</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=156347</guid>
+	<pubDate>Mon, 20 Apr 2026 00:32:50 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Elf Cannon</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=180306#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_elf_cannon-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=180306#p&quot;&gt;
+			Elf Cannon&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=180306#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;Merry Christmas and Happy Decemberween everyone!&lt;/p&gt;
+&lt;p&gt;Here's my cartridge for this year's &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=153178&quot;&gt;Advent Calendar&lt;/a&gt;, a collection of 31 holiday themed games packaged in an adorable menu cartridge. For the full experience, you can open each advent box &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=advent2025#p&quot;&gt;here&lt;/a&gt;, or load #advent2025 from inside PICO-8.&lt;/p&gt;
+&lt;p&gt;Thanks to &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=34825&quot;&gt; @kevinthompson&lt;/a&gt; and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=49583&quot;&gt; @bikibird&lt;/a&gt; for organising the jam and wrangling so many elves, and to everyone who took part and made it such an enjoyable event.&lt;/p&gt;
+&lt;h1&gt;How To Play&lt;/h1&gt;
+&lt;p&gt;Aim your cannon with LEFT / RIGHT, and hold [O] / Z for fine adjustments.&lt;/p&gt;
+&lt;p&gt;The goal is to collect all of the gems in each room as efficiently as possible. Or alternatively, to just have fun hurling elves out of a cannon (don't worry -- they like it). Be careful not to run out of elves! They became your final score at the end of the game.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/elf cannon_5.gif&quot; alt=&quot;&quot; /&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=153728</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=153728</guid>
+	<pubDate>Thu, 25 Dec 2025 04:24:26 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Blue and Lefty (PICO-1k)</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=174893#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_bnl-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=174893#p&quot;&gt;
+			Blue and Lefty (PICO-1k jam)&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=174893#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;Help Lefty munch all of the tomatoes, but don't get squashed!&lt;/p&gt;
+&lt;p&gt;Z or C to jump. It is easy to get stuck ~ press ENTER to retry a room via the pause menu. Push items around by walking into them or by jumping on them from a decent height.&lt;/p&gt;
+&lt;p&gt;Made for &lt;a href=&quot;https://www.lexaloffle.com/bbs/?cat=7#sub=0&amp;amp;mode=carts&amp;amp;tag=pico1k&amp;amp;orderby=ts&quot;&gt;#pico1k&lt;/a&gt; 2025 in 1024 bytes (thanks Liquidream &amp;amp; Shrinko-8!)&lt;/p&gt;
+&lt;p&gt;All PICO-1k entries at itch: &lt;a href=&quot;https://itch.io/jam/pico-1k-2025/entries&quot;&gt;https://itch.io/jam/pico-1k-2025/entries&lt;/a&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;I used a lot of one-off character printing to get both the gfx and map data to fit into a single print statement that compresses to 360 bytes. Each 8x8 room quadrant is encoded as two &lt;a href=&quot;https://www.lexaloffle.com/dl/docs/pico-8_manual.html#One_off_characters&quot;&gt;P8SCII \^. commands&lt;/a&gt;: one for the walls (using &lt;a href=&quot;https://www.lexaloffle.com/dl/docs/pico-8_manual.html#P8SCII_Outlines&quot;&gt;\^o&lt;/a&gt; to get a different colour for floors) and one for either tomatoes OR pink blocks. A lot of repetition and hand-crafted P8SCII shuffling was used to allow the code compression to kick in.&lt;/p&gt;
+&lt;p&gt;Here are some gifs showing repetition in the room data, and also the print() statement in action using different sub() lengths to show the different layers (which is why there is sometimes junk at the end when \^. data is cropped short and spills out).&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/making_of_0.gif&quot; alt=&quot;&quot; /&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/making_of_1.gif&quot; alt=&quot;&quot; /&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=151835</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=151835</guid>
+	<pubDate>Wed, 01 Oct 2025 03:42:42 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>PICO-8 0.2.7</title>
+            <description>
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/pico8_027_postcard.gif&quot; width=728 height=728 alt=&quot;&quot; /&gt;
+&lt;p&gt;Hey All, &lt;a href=&quot;https://www.pico-8.com&quot;&gt;PICO-8&lt;/a&gt; 0.2.7 is now up on &lt;a href=&quot;https://www.lexaloffle.com/games.php?page=updates&quot;&gt;lexaloffle&lt;/a&gt;, &lt;a href=&quot;https://www.humblebundle.com/home/library&quot;&gt;Humble&lt;/a&gt; and &lt;a href=&quot;https://lexaloffle.itch.io/pico-8&quot;&gt;itch.io&lt;/a&gt;. No CHIP/PocketCHIP build yet, sorry! (my last PocketCHIP died -- I'll come back to that later)&lt;/p&gt;
+&lt;p&gt;This update introduces some late additions to the API before freezing at 0.3, and improvements aimed at handheld devices. 0.2.7 also includes an important security patch for a vulnerability affecting untrusted carts running locally (see below).&lt;/p&gt;
+&lt;h2&gt;RRECT&lt;/h2&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/rrect_0.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;This feature was needed for &lt;a href=&quot;https://www.picotron.net&quot;&gt;Picotron&lt;/a&gt; but I think also feels at home in PICO-8 / Voxatron. rrect() and rrectfill() take x,y for the top left corner, a width and height of the rectangle, and a radius for the corners. When the radius is 0 (the default), rrect / rrectfill act as an alternative to rect / rectfill when it is more convenient to specify a width and height rather than x1, y1.&lt;/p&gt;
+&lt;h2&gt;Outlines &amp;amp; Underlines&lt;/h2&gt;
+&lt;p&gt;P8SCII in 0.2.7 has new commands for outlining and underlining text. To get an outline, use \^o followed by a single character for colour, and two hex characters that indicate which of the 8 neighbouring pixels to draw:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;0x01    0x02    0x04
+0x08     --     0x10
+0x20    0x40    0x80
+&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;For example, to draw a dot with a red(8) outline of the lower neighbours (0x20+0x40+0x80) and the top left neighbour (0x1), the command would be: ?&amp;quot;\^o8e1.&amp;quot;&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/outlines_0.png&quot; width=384 height=384 alt=&quot;&quot; /&gt;
+&lt;p&gt;The underline command \^u does not take any parameters; it draws a line in the foreground colour 1 pixel below the bottom of the character. See the manual for more details:&lt;br /&gt;
+&lt;a href=&quot;https://www.lexaloffle.com/dl/docs/pico-8_manual.html#P8SCII_Outlines&quot;&gt;https://www.lexaloffle.com/dl/docs/pico-8_manual.html#P8SCII_Outlines&lt;/a&gt; &lt;/p&gt;
+&lt;h2&gt;Cart Prefetching &amp;amp; Cache Surfing&lt;/h2&gt;
+&lt;p&gt;Cartridges that are listed in SPLORE are now proactively fetched from the BBS in the background, instead of downloading a cart only once it is selected. This makes it easier to grab a bunch of cartridges from the BBS and then play them while offline. Simply list the carts you'd like to download (e.g. by scrolling through NEW and selecting [LOAD MORE]), and wait for a few seconds for them to finish downloading. There is a small colourful spinner animation in the top left corner that indicates batch downloading is in progress. It is visible when a cartridge is not selected (e.g. on the [more] or [update] menu items), which you can see in the gif below.&lt;/p&gt;
+&lt;p&gt;Prefetching can be disabled (or made more aggressive) in config.txt with:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;max_prefetch_threads 0&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/cache_surfing.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;Cartridges that are downloaded to the local cache can also be listed newest first from the local files list under [CACHE] in the root directory. In the gif, you can see prefetched cartridges showing up in the cache listing each time [REFRESH] is selected.&lt;/p&gt;
+&lt;p&gt;Note that BBS cartridges that are downloaded are never automatically deleted from the cache (they do not expire), so there is normally no need to manually download and copy cartridges if they can be found in splore (e.g. by adding them to your favourites).&lt;/p&gt;
+&lt;p&gt;Favourited cartridges in the cache do not necessarily have any metadata stored (author, full title), and show up as just the cart id. For such carts, metadata is fetched from the BBS the next time the cartridge is run while internet is available.&lt;/p&gt;
+&lt;h2&gt;BBS Favourite Listings&lt;/h2&gt;
+&lt;p&gt;To list cartridges that you have favourited via the website (while logged in), you can now use the search section in splore:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Set your favourites (or likes) to public on the &lt;a href=&quot;https://www.lexaloffle.com/settings.php&quot;&gt;settings&lt;/a&gt; page&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;In PICO-8, seach for: &lt;code&gt;fav:username&lt;/code&gt; or &lt;code&gt;like:username&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Multicart Export Limit: 32 Cartridges&lt;/h2&gt;
+&lt;p&gt;0.2.7 now allows up to 32 cartridges in a single HTML or binary export, an increase from the previous limit of 16. This is aimed at [groups of] authors who would like to release bundles of carts, and I think 32 is a cute size in that context. I've heard from several groups who are interested in creating &amp;quot;n-in-1 game&amp;quot; style collections, which PICO-8 is naturally suited for, and 16 cartridges isn't quite enough for that. I don't think I could stomache going as far as 64 though -- you'd need to start packing multiple tiny games per cart for that!&lt;/p&gt;
+&lt;p&gt;[The downside of course is that a 32 cart limit does introduce extra unwanted gravity towards Making Bigger Things. However, there have only been a handful of projects that have pushed the 16 cart limit in order to cram extra content into a single game, and I don't think any of them would have suffered from this new limit.]&lt;/p&gt;
+&lt;h2&gt;Security Patch&lt;/h2&gt;
+&lt;p&gt;When run un-sandboxed (i.e. as a local cart), ls() in 0.2.6b and earlier caused a buffer overrun for long input strings, allowing a hypothetical bad actor to construct an &lt;a href=&quot;https://en.wikipedia.org/wiki/Arbitrary_code_execution&quot;&gt;RCE&lt;/a&gt; attack. A proof of concept for such an attack that works under windows &lt;a href=&quot;https://www.reddit.com/r/pico8/comments/1m3xx7z/p8pwn_pico8_v026b_sandbox_escape_rce_exploit/&quot;&gt;was posted&lt;/a&gt; 4 weeks ago, but the author kindly took it down soon after while I worked on this patch. In 0.2.7 I've fixed that particular case, audited the codebase for similar issues, and introduced some extra safeguards for string handling that is in code paths reachable by the userland api. I opted to release it along with 0.2.7 features to encourage as many users to update as possible.&lt;/p&gt;
+&lt;p&gt;This vulnerability does not impact cartridges that are run directly from splore or via load #foo, and I have been monitoring the BBS cartridge submissions for anything suspicious. In any case, please consider updating soon especially if you planning on running carts locally from un-trusted sources.&lt;/p&gt;
+&lt;h2&gt;Changelog&lt;/h2&gt;
+&lt;p&gt;&lt;div&gt;&lt;div&gt;&lt;input type=&quot;button&quot; value=&quot; Show &quot; onClick=&quot;if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';		this.innerText = ''; this.value = ' Hide '; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = ' Show '; }&quot;&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;display: none;&quot;&gt;&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;v0.2.7
+
+Added: rrect, rrectfill(x,y,w,h,corner_radius,col)
+Added: ?&amp;quot;\^o8ff...&amp;quot; to print outlines (col, 2 hex values for neighbour bits)
+Added: ?&amp;quot;\^uunderline&amp;quot;
+Added: ?&amp;quot;\^;&amp;quot; and ?&amp;quot;\^,&amp;quot; for one-off characters that respect padding
+Added: browse cached carts via splore's local tab
+Added: background cart downloading (any bbs cart visible in a splore list is fetched from cdn)
+Added: splore: search publicly listed favourites, likes // fav:username or like:username
+Added: splore: search for top-starred by time // t:month t:week t:20 for last n days, tr:2022 for time range
+Added: sfx(n) returns the channel index it was played on
+Added: config.txt: boot_to_splore 1 // always launch splore on startup. same as using the -splore commandline switch
+Added: config.txt: accept_future 1  // allow loading cartridges created with future versions of PICO-8
+Added: when multiple displays are present, fullscreen favours the display that the window is currenly inside
+Changed: print&amp;quot;\^w\^t\^=...&amp;quot; draws horizontal stripes (used to be the same as \^p)
+Changed: max multicart export is now 32 cartridges, max serial file size is 512k (was 16, 256k)
+Changed: cartdata() can switch between up to 4 different ids per session
+Changed: Mac build uses statically linked libcurl (used to make a system() call to curl for each request)
+Fixed: ls(longstr) causes buffer overrun // dangerous, but doesn't apply to sandboxed (bbs) carts 
+Fixed: circfill with a negative radius and inverted drawing bit set is a NOP (should fill entire screen)
+Fixed: drawing filled shapes completely outside of clip rectangle sometimes crashes under web (illegal read)
+Fixed: memory corruption when using remapped video memory after reboot
+Fixed: ?&amp;quot;\^c&amp;quot; doesn't cost any cpu (should be same as cls())
+Fixed: dset() not flushed on run() when data changes more than once in the last second
+Fixed: ?&amp;quot;⁷s000&amp;quot; or ?&amp;quot;\as00&amp;quot; crashes on Mac OS X // bad assumption about null termination; explains #tomorrowswinds crash
+Fixed: coresume() only returns first return value
+Fixed: splore: while in fold-out cart menu, PAGEUP, PAGEDOWN, HOME, END apply to cart list instead of cart menu cursor
+Fixed: merge_joysticks maps multiple players to a single controller instead of vice versa ._.
+Fixed: import/drop a png: colourfitting secret colours fails when the display palette entries have any of bits 0x70 set
+Fixed: katakana mode ltsu lya lyu lyo produces ッャュョ instead of っゃゅょ (also: added xtsu xya xyu xyo alternative) 
+Fixed: first note of sfx 63 clobbered when previewing waveform instrument
+Fixed: ctrl-c inside sfx data copies nothing when no notes are selected (should copy whole sfx as a [sfx] snippet)
+Fixed: (rc3) print() with transparent colour followed by a memcpy to non-video memory area causes +0x10 on each value 
+Fixed: (rc3) underline doesn't respect draw palette colour mapping
+Fixed: (rc4) p8scii \^x, \^y values are clamped to 8 when drawing background (e.g. ?&amp;quot;\#5\^yafoo&amp;quot; background is too short)
+Fixed: (rc4) cstore(..., &amp;quot;foo.p8.rom&amp;quot;) is stored as a png named .p8.rom&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=150992</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=150992</guid>
+	<pubDate>Sat, 16 Aug 2025 14:03:22 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Midnight Blue</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=159783#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_midnight_blue-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=159783#p&quot;&gt;
+			Midnight Blue&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=159783#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;Merry Christmas everyone! This winter, don't forget to spend quality time with your &lt;a href=&quot;https://www.youtube.com/watch?v=upH1QZU4Z0Y&quot;&gt;snowman friend&lt;/a&gt;. You can collect stars too if you like, but the real treasure is memories of whooshing through the snowy landscape together.&lt;/p&gt;
+&lt;p&gt;Use DPAD/cursors to fly around, and fly downwards for extra speed. After unlocking star mode, tab (or the pause menu) can be used to toggle it on -- press [O] (Z/C) to add a star and [x] to remove the last placed star. Toggle edit mode back off to return to collecting them.&lt;/p&gt;
+&lt;p&gt;Created for the &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=145806&quot;&gt;2024 PICO-8 Advent Calendar&lt;/a&gt;, which also comes as an &lt;a href=&quot;https://itch.io/jam/pico-8-advent-calendar-2024/entries&quot;&gt;itch collection&lt;/a&gt;. There are 25 great games in there, along with a lovely calendar cart by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=42184&quot;&gt; @SmellyFishstiks&lt;/a&gt; to explore them ~ &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=advent2024#p&quot;&gt;check it out!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/santasack_0.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/freds72_islands_0.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/p8per_snowflakes_4.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=146286</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=146286</guid>
+	<pubDate>Wed, 25 Dec 2024 07:54:50 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>GIFs and Postcarts</title>
+            <description>
+&lt;p&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/postcart300.gif&quot; width=0 height=0 alt=&quot;&quot; /&gt;&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=156452#p&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/kitty_loves_twisters.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=156075#p&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/9551/squishy_77.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=156347#p&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/43011/zx_0.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;// by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=9551&quot;&gt; @kittenm4ster&lt;/a&gt; and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=43011&quot;&gt; @Minion&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&quot;&gt;GIF Gallery&lt;/a&gt; is a new corner of the BBS where GIFs &amp;amp; postcarts can be shared as separate items and live forever&amp;sup1; in their uncompressed glory. Each profile page has its own GIF section, and there is a separate gallery for just the postcart GIFs:&lt;br /&gt;
+&lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&amp;amp;postcarts=1&quot;&gt;https://www.lexaloffle.com/bbs/superblog.php?mode=gifs&amp;amp;postcarts=1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;GIF posts don't show up in thread activity lists, so adding many separate GIFs is fine. I think it will be useful for things like tiny dev updates that are too small to be bloggy, gameplay captures, and archiving old tweetcarts. And of course some wee experimental ideas only really need to live as a gif rather than a whole cart. GIFs do show up in the &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php&quot;&gt;superblog feed&lt;/a&gt;, and can be pinned to your profile page.&lt;/p&gt;
+&lt;p&gt;Click &lt;a href=&quot;https://www.lexaloffle.com/bbs/?add_gif=1&quot;&gt;[here]&lt;/a&gt; to add a GIF. You can capture from any lexaloffle fantasy machine using ctrl-8, ctrl-9, or shift-ctrl-8 in Picotron to select a more squareish region.&lt;/p&gt;
+&lt;h1&gt;Postcarts&lt;/h1&gt;
+&lt;p&gt;Postcarts are tiny programs (300 chars or less), and can live on social media (#postcart on &lt;a href=&quot;https://mastodon.social/tags/postcart&quot;&gt;mastodon&lt;/a&gt; and &lt;a href=&quot;https://bsky.app/search?q=postcart&quot;&gt;bluesky&lt;/a&gt;), and now also the BBS: just include a code snippet when &lt;a href=&quot;https://www.lexaloffle.com/bbs/?add_gif=1&quot;&gt;posting a gif&lt;/a&gt; and the code size and postcart tag are automatically added:&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/postcart300.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;wish you were here&lt;/p&gt;
+&lt;p&gt;(300 chars)&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;
+::_::⧗=256for x=0,⧗ do
+line(x,0,x-⧗,⧗,({12,7,8})[1+x\4%4])end
+memset(25088,119,7168)pal(0,7,1)
+?&amp;quot;\-f\^.⁘&amp;gt;⁘&amp;gt;⁘\0\0\0postcart\n\|j\-h300 chars&amp;quot;,0,14,0
+for n=0,799do x=n%40y=n\40
+if(pget(x,y+10)&amp;lt;1)?chr(16+((y/3+x/2-t()*4)%6)),7+x*3,26+y*3,4
+if(n&amp;lt;23)?chr(16+(n+t()*8)%8),8+n*5,20+n%2*82,6
+end flip()goto _
+&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;// Don't worry, that code is not really meant to be readable.&lt;/p&gt;
+&lt;p&gt;I miss making &lt;a href=&quot;https://twitter.com/search?q=%23tweetcart&quot;&gt;tweetcarts&lt;/a&gt;, but don't feel particularly excited to make them for twitter anymore. Postcarts are an attempt to offer something in the same spirit, but that is platform independent and relatively eternal&amp;sup1;. After experimenting with a few sizes, I think 300 is fun to work with and a sweet spot in that neighborhood of round numbers. It is also nice that old tweetcarts can be reposted as-is to the BBS, and by sheer coincidence bluesky posts are 300 characters and use the same character counting as PICO-8 (🐱 is 1 char).&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=156357#p&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/24137/terrplot_0.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=156286#p&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/10258/tweet_2024-10-10_0.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=156242#p&quot;&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/rainbow_loop_1.gif&quot; width=256 height=256 alt=&quot;&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;// by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=24137&quot;&gt; @luchak&lt;/a&gt; and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=10258&quot;&gt; &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=10258&quot;&gt; @AndyMakes&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Bluesky doesn't support uploading gifs directly but you can use something like &lt;a href=&quot;https://cloudconvert.com/gif-to-mp4&quot;&gt;cloudconvert&lt;/a&gt; to generate an mp4. Mastodon does convert automatically from gif, but the default quality is quite bad. If you are new to bluesky or the fediverse, don't forget you can find other lexaloffle folk via the superblog offsite pages: &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?cat=-3&amp;amp;suggest_follows=bluesky&quot;&gt;https://www.lexaloffle.com/bbs/superblog.php?cat=-3&amp;amp;suggest_follows=bluesky&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you're new to the world of size coding, you might light to check out &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=16330&quot;&gt; @2darray&lt;/a&gt;'s article on &lt;a href=&quot;https://demoman.net/?a=optimizing-for-tweetcarts&quot;&gt;tweetcart optimisations&lt;/a&gt;, &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=43694&quot;&gt; @PrincessChooChoo&lt;/a&gt;'s &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=37886&quot;&gt;Guide for Making Tweetcarts&lt;/a&gt;, and @TRASEVOL_DOG's &lt;a href=&quot;https://trasevol.dog/2018/01/24/di20/&quot;&gt;doodle insights on how to make a twister&lt;/a&gt;. For more examples of what kind of programs are possible, check out &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=37618&quot;&gt; @Munro&lt;/a&gt;'s cart-ized &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=39199&quot;&gt;tweetcart collection&lt;/a&gt;.&lt;/p&gt;
+&lt;h1&gt;Physical Postcards&lt;/h1&gt;
+&lt;p&gt;If you squint, postcarts and postcards are a really similar format! A nice picture on the front coupled with a short message that describes it / some short text.&lt;/p&gt;
+&lt;p&gt;If the postcarts collection becomes large enough over time, I'd love to print a bunch of them to display at &lt;a href=&quot;https://www.picopicocafe.com&quot;&gt;Pico Pico Cafe&lt;/a&gt; (the place PICO-8 was named after and developed inside). The postcards would be square with a screenshot on the front and code on the back, and can be viewable on a special machine that scans the code and runs it. So it would feel a bit like thumbing through vinyls and choosing one to put on a record player.&lt;/p&gt;
+&lt;p&gt;If you would your postcart to be included in that collection, there is a checkbox for that while submitting. The more postcarts the merrier!&lt;/p&gt;
+&lt;h1&gt;Thanks!&lt;/h1&gt;
+&lt;p&gt;These projects were inspired by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=10258&quot;&gt; &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=10258&quot;&gt; @AndyMakes&lt;/a&gt;&lt;/a&gt;' &lt;a href=&quot;https://twitter.com/wondervillenyc/status/1369020502832996364&quot;&gt;tweetcart gallery&lt;/a&gt; at &lt;a href=&quot;https://www.wonderville.nyc/&quot;&gt;Wonderville in Brooklyn&lt;/a&gt;, &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=13953&quot;&gt; @Adam Atomic&lt;/a&gt;'s OG &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=3726&quot;&gt;tweetjam thread&lt;/a&gt;, the amazing world of &lt;a href=&quot;https://twitter.com/search?q=%23tweetcart&amp;amp;src=typed_query&quot;&gt;tweetcarts&lt;/a&gt; that many folks have created over the years, and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=13822&quot;&gt; @Liquidream&lt;/a&gt;'s excellent &lt;a href=&quot;https://mastodon.gamedev.place/@Pico8TweetCarts&quot;&gt;tweetcart archival account&lt;/a&gt; on mastodon.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&amp;sup1;by modern internet standards&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=145008</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=145008</guid>
+	<pubDate>Sat, 02 Nov 2024 11:01:48 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Jar Life</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=155392#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_jarlife-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=155392#p&quot;&gt;
+			Jar Life&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=155392#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;h2&gt;Controls&lt;/h2&gt;
+&lt;p&gt;Z/C to jump&lt;br /&gt;
+X to bunch up / hoist / throw&lt;/p&gt;
+&lt;p&gt;Save 4 creatures in each room to progress to the next level (not everyone needs to make it out alive!). Grab a key to open the door, but the player can not enter until 4 creatures have passed through. To restart at any time, press ENTER and choose &amp;quot;restart level&amp;quot;.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/jarlife-1_0.gif&quot; alt=&quot;&quot; /&gt;
+&lt;hr /&gt;
+&lt;p&gt;Made for Ludum Dare 56. You can find the jam page (and play the compo version) here: &lt;a href=&quot;https://ldjam.com/events/ludum-dare/56/jar-life&quot;&gt;https://ldjam.com/events/ludum-dare/56/jar-life&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Changes&lt;/h2&gt;
+&lt;p&gt;jarlife-0: ldjam compo version&lt;/p&gt;
+&lt;p&gt;jarlife-1: added 'x to retry' when there are no longer any creatures left to save, but less than 4 have exited and the player is still alive.&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=144631</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=144631</guid>
+	<pubDate>Sun, 06 Oct 2024 22:06:12 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>BLORB</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=155243#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_blorb-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=155243#p&quot;&gt;
+			BLORB (pico-1k)&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=155243#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;h2&gt;BLORB LIKES CANS. GET CANS!&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;DPAD / Cursors to Move&lt;/li&gt;
+&lt;li&gt;Hold X to Grab / Retract&lt;/li&gt;
+&lt;li&gt;Retract all the way back to the portal to collect a can. &lt;/li&gt;
+&lt;li&gt;You only get 1 life ~ CTRL-R to restart if you crash (or open the menu with ENTER).&lt;/li&gt;
+&lt;li&gt;There is no sound in space (I mean .. there is no space for sound)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Good luck! &lt;/p&gt;
+&lt;p&gt;This is a game made in 1024 bytes for &lt;a href=&quot;https://itch.io/jam/pico-1k-2024&quot;&gt;PICO-1k Jam 2024&lt;/a&gt;, co-designed and pixelled by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=11378&quot;&gt; @castpixel&lt;/a&gt; (&lt;a href=&quot;https://twitter.com/castpixel&quot;&gt;twitter&lt;/a&gt;). It is our third production as POD Design; you can find the first two &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=98017&quot;&gt;here&lt;/a&gt; and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=76564&quot;&gt;here&lt;/a&gt;. BLORB is also up on &lt;a href=&quot;https://castpixel.itch.io/blorb&quot;&gt;itch&lt;/a&gt; and has a &lt;a href=&quot;https://itch.io/jam/pico-1k-2024/rate/3008293&quot;&gt;PICO-1K entry page&lt;/a&gt;. Thanks as always to &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=13822&quot;&gt; @Liquidream&lt;/a&gt; for running this great jam, and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=29645&quot;&gt; @thisismypassword&lt;/a&gt; for the invaluable &lt;a href=&quot;https://thisismypassport.github.io/shrinko8/&quot;&gt;Shrinko8&lt;/a&gt;!&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/blorb_1k.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;blorb.p8.rom as a hexdump because it looks good:&lt;/p&gt;
+&lt;p&gt;&lt;div&gt;&lt;div&gt;&lt;input type=&quot;button&quot; value=&quot; Show &quot; onClick=&quot;if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';		this.innerText = ''; this.value = ' Hide '; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = ' Show '; }&quot;&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;display: none;&quot;&gt;&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;0070786105BB0400679E73C731C1D945707074C8D9497742141C1A2597DCDEBC
+45D01C52BC46707CF302C5EDC50B14D715E715A7B69670383682B208CEBB64EE
+AAE2F866B4BC29BD6AA31C8B8E7F868DABCE9AE89AE4C0F2BE2C4BDBF2B4666E
+69B019386FC425F179A9CB8EEB268220BFEDBA859D8DE4B8A88CA28DBABC3090
+0A30FEB599D6F969A35134138503D181DA02D72D8F6503D3DDDA92179AB16CA2
+EA5E41A5247C878D577880DD7E6EE78047588DAA3AF0A14A48B8FB0ED5FEE45E
+B7679438AAA3A99DB5B5E8869D51F324499034F50171A521B0B7B03532353072
+433C953D435C365DB6B1536D36FDEEC246323B508665D8471375BCBBDCF6ABE3
+AB7B615FE7775655DC36CD76DA56ABAB6353132B9B03537511E52E595A991D6A
+E7E35051602508BA7AEA01B215B980602AEB3D3DE6798C9613531341D0DD3A96
+0FA4F909B5C1F388A3491079D501C5875027E73DFC15AFBF168C67ED1D497084
+03DAE484E2615F7FA04A0FEBBAA70E74C2EA7A6DF95DAB76E50DAF6A1F310B26
+EBC601D3EB4DFC364F1DBEE1238E545B5530EAB93258AF82377BC0E5ADE8A9CB
+E01CEDA0174A373D91BD5138B5E699951BC3AFA0B8BF485FAD0D6E8BE3627820
+085E69AE6EEF1C4E9B6065E2E82B0EF5E4CE5CD7A7DB4DD00C948FB1B138927B
+6265280D16EB3A8FBA3A5C1A8BE381D1EED13C35355CD7611C44B393CDF31606
+18F2D405E1B379E28289EC213AAD813C0E8766E50D740792A581F2020994AACB
+5407868A8DD5AE09A6363265C431175D7F40163CEFD619A744F78C0DDC14ECDC
+D31EA528719A5CCB55575D75DA758D74437EC085D75E1645656F8385FAB8CB4E
+DD5C896F947C5C9958BA343B315F884D70C62DE585136755EB971D51574A14BA
+56FD52385296A76C65CFB3725771E3EA9242DCD48E9A43B038D48DA9508EBE4D
+F938D58D071FBC939F3193094708BE0C2C07D97615EF88D814D76AEDD8616E29
+5EEA06EBB11336A3A9209209D91C789DF524985F0E8281300876F2D6056D2310
+FE2C18402164A091A5EA956866E281F0C67847E3A02DE34387D75DEFECD46E6E
+627523D82BD774A9AA8963B3C4340B61335FCEB9DE8D56C096AD7A990D476B05
+099FED7451311E6A636C647B4349B62550944F4517A49BDDCED68C11FA68A128
+DACBC6F270A290CF52321061288ABC7FACE92B92224E8502EAC952ADC41BCE88
+9A215116EF46CD905FD65548723D0D9D8E81E1313D820B3686E2D8D58A2D5D37
+32578C0E559BF3C1DCFCC6EAD071D979238F55314C502EC52074B6546EECEECA
+9544D18D1B6973C85CAA50309D85FA666639C45E91FDBFC1F08062573D657050
+7DC05359A48620187246718360C08E07469A7CCD917ED540504CCD9BC9BC974C
+A08320494485866C612FEC5490ED960C5791F689CEC05E61925E49204EB4A722&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/p&gt;
+&lt;p&gt;There are comments in the source code of blorb-1 (use the &amp;quot;Code&amp;quot; pulldown under the cart player above). For the minified 1024 byte version: &amp;gt; LOAD BLORB-0&lt;/p&gt;
+&lt;h1&gt;Technical Notes&lt;/h1&gt;
+&lt;p&gt;As usual, to get this to fit in 1k some entertaining hackery and ugly code was required:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;A single loop is used to draw the nebula, stars and to decode the gfx from a string. The nebula lines are sometimes drawn over stars, making them twinkle -- a happy accident.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;One more loop is used to draw both the spacejunk and the chain segments. So the chain can never be longer than the maximum number of rocks / aliens.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The eye of each alien is just the last drawn foot duplicated 10 pixels higher.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/blorb_junk.gif&quot; alt=&quot;&quot; /&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;A pixel under the player is sampled for colissions (colours 8~15). There are no &amp;quot;Objects&amp;quot; -- aliens only exist as drawn pixels.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The same pixel is also tested when adding a new chain segment. If it is already the colour of the chain (4), the add() is skipped. So the shape of the segment character determines how frequently segments are added, and the retraction speed.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The graphics are stored as a 320 character string, where each byte encodes 2 bytes in the spritesheet; bits 0xff are split into bits 0x3333. 44 is added to each encoded byte to get it to compress better. Less escape codes like \0 are needed in the string, and +44 happens to give a distribution of values that compress better with the surrounding code. Mistakes in the decoder produced many beautifully grotesque results like this one:&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/blorb_corrupted.png&quot; alt=&quot;&quot; /&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The portal radius (pr) has many meanings: it is used for the chain colour so that it fades out as the portal opens and closes, and is used to determine the state of the game (large == playing, 0 == finished level, 0.1 == died). The player sprite colours are also set to the portal radius when colliding, so that it looks like it is getting sucked in and then eventually becomes hidden. Some alternative portals with varying byte costs:&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/blorb_portals.gif&quot; alt=&quot;&quot; /&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=144570</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=144570</guid>
+	<pubDate>Thu, 03 Oct 2024 16:57:02 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>PICO-8 0.2.6</title>
+            <description>
+&lt;p&gt;Hey All! PICO-8 0.2.6b is up now up on &lt;a href=&quot;https://www.lexaloffle.com/games.php?page=updates&quot;&gt;lexaloffle&lt;/a&gt;, &lt;a href=&quot;https://www.humblebundle.com/home/library&quot;&gt;Humble&lt;/a&gt;, &lt;a href=&quot;https://lexaloffle.itch.io/pico-8&quot;&gt;itch.io&lt;/a&gt;, and for &lt;a href=&quot;https://lexaloffle.com/bbs/?tid=34009&quot;&gt;PocketCHIP&lt;/a&gt; and web (&lt;a href=&quot;https://pico-8-edu.com&quot;&gt;Education Edition&lt;/a&gt;). Note: you'll need to update to 0.2.6b to play new carts and SFX snippets created in 0.2.6!&lt;/p&gt;
+&lt;h1&gt;Inverted Draw Operations&lt;/h1&gt;
+&lt;p&gt;Thanks to &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=28958&quot;&gt; @p01&lt;/a&gt; for nudging me about this one! Filled draw operations (circfill, ovalfill, rectfill) can now be drawn inside-out: every pixel outside the area is drawn instead of every inside pixel. This can be controlled in a way similar to setting the fill pattern per draw call: first &lt;code&gt;poke(0x5f34,0x2)&lt;/code&gt; to enable inverted draws, and then set bits 0x1800 in the colour argument. Here is a snippet to blank out everything except a circle in the middle (that changes size):&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;poke(0x5f34,0x2)
+circfill(64,64,50+cos(t()/4)*10,0 | 0x1800)&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/jelpi_circ_0.gif&quot; width=384 height=384 alt=&quot;&quot; /&gt;&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/inv_draw_circs.gif&quot; width=384 height=384 alt=&quot;&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;And a short program that draws a tunnel:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;
+function _draw()
+
+	cls()
+	poke(0x5f34,0x2)
+
+	-- hold ❎ to skip fill
+	cc = circfill
+	if (btn(❎)) cc = circ
+
+	for z=7,1,-1 do
+		local sx = cos(z/15+t()/4) * 50
+		local sy = sin(z/15+t()/4) * 50
+		cc(64+sx/z,64+sy/z,64/z, 7+z | 0x1800)
+	end
+end&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;h1&gt;High Memory Video Mapping&lt;/h1&gt;
+&lt;p&gt;Before 0.2.6, display memory and spritesheets could be mapped to each other (at 0x0000, and 0x6000). They can now also be mapped to one of the four high 2k sections at 0x8000, 0xa000, 0xc000, and 0xe000, as long as they don't overlap with the map mapping which takes precedence. There is a nominal cpu cost when a mapped region changes between graphics and map, but otherwise changing mappings is &amp;quot;free&amp;quot; apart from the poke() call overhead.&lt;/p&gt;
+&lt;p&gt;This was a previously rejected wishlist feature, but due to a &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=130832#p&quot;&gt;bug&lt;/a&gt; discovered (and rightly abused!) by @StinkerB06, it seemed proper to offer this as a substitute before that bug is &amp;quot;fixed&amp;quot; in a future version. Well played!&lt;/p&gt;
+&lt;p&gt;Here's an example of moving the spritesheet to 0x8000 so that 0x0 can be used for something else. Just a reminder of a confusing gocha: remapping the spritesheet remaps the whole memory area 0x0..0x1fff. So once @0x5f54 is set to e.g. 0x80, even memory functions like memcpy, memset that operate on 0x0..0x1fff will be operate on 0x8000..0x9fff.&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;-- copy spritesheet to 0x8000
+memcpy(0x8000,0x0,0x2000)
+-- clear spritesheet at 0x0 to prove it is no longer used!
+memset(0x0,0,0x2000)
+-- remap spritesheet to 0x8000
+poke(0x5f54,0x80)
+-- draw something to prove it worked
+spr(1, 50,50)&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;h1&gt;Waveform Instruments&lt;/h1&gt;
+&lt;p&gt;Waveform instruments work roughly the same as SFX instruments: they each take up one SFX slot worth of data (SFX 0..7), and can be triggered from a regular SFX. But instead of treating the 64 bytes of note data as a regular SFX, they are used to represent 64 8-bit samples of a short looping waveform. Click on the new toggle button at the top right of the SFX editor to draw a waveform, and optionally pitch it an octave down with the &amp;quot;bass&amp;quot; toggle button. Waveform instruments can be used from inside SFX instruments, and also observe the detune, reverb and dampen filters.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/waveform_editor.png&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;Here are a couple of short demos (excuse the new WIP player -- it needs an initial tap to load it for browser compatibility). The first pattern shows some custom bass and lead instruments that are quite different from the built-in waveforms. Patterns 2&amp;amp;3 are more subtle, but those two instruments are also quite tonally different from any of the standard ones.&lt;/p&gt;
+&lt;p&gt; &lt;iframe src=&quot;sfxp2.php?id=1_6&quot; width=&quot;402&quot; height=&quot;300&quot; style=&quot;border:none; overflow:hidden&quot; scrolling=&quot;no&quot; allow=&quot;autoplay&quot;&gt;&lt;/iframe&gt;&lt;a style=&quot;cursor:pointer; font-size:8pt&quot; 
+	onclick='
+ 		
+ 		var el = document.getElementById(&quot;sfxcode_1_6&quot;);
+
+ 		if (el.style.display == &quot;none&quot;)
+ 			el.style.display = &quot;&quot;;
+ 		else
+ 			el.style.display = &quot;none&quot;;
+ 		
+ 		microAjax(&quot;/bbs/sfxc/1_6.txt&quot;,
+				function (retdata){
+					var el = document.getElementById(&quot;sfxcode_1_6&quot;);
+					el.innerHTML = retdata;
+					el.focus();
+					el.select();
+				}
+			);
+ 	'&gt;
+
+ 	[sfx]
+
+	&lt;/a&gt;
+		&lt;textarea rows=3 class=lexinput id=&quot;sfxcode_1_6&quot; style=&quot;width:480px;background-color:#fed;display:none;overflow:hidden;
+	 	font-size:4pt;&quot;&gt;&lt;/textarea&gt;
+	&lt;/p&gt;
+&lt;p&gt;I think that doodling custom waveforms is great fun and opens up a new world of possibilities, but of course that in itself does set off alarm bells in terms of fantasy console design. I've come to view them as a worthwhile source of complexity that feels playful rather than overwhelming, and without creating a discontinuous jump in the &amp;quot;PICO-8 sound&amp;quot;. Having said that, I'm sure I'll look back one day at earlier PICO-8 music with nostalgia for its particular simple charms. Here's a fitting tune by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=44175&quot;&gt; @ridgek&lt;/a&gt; to send off the old version!&lt;/p&gt;
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=137660#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_fairwellfairfriend-0.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=137660#p&quot;&gt;
+			Farewell, Fair Friend 🎈&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=44175&quot;&gt;
+			ridgek&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=137660#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;h1&gt;Music Scale Snapping&lt;/h1&gt;
+&lt;p&gt;A low-key (ha!) feature of PICO-8 since very early on is that holding CTRL while drawing frequencies snaps each note to the C minor pentatonic scale. This is useful for both sound effects and music -- you can't really go wrong walking up and down (or jumping around) those 5 notes.&lt;/p&gt;
+&lt;p&gt;In 0.2.6, the scale that is snapped to while holding CTRL can now be customized in the music editor. There is a toggle button at the bottom right to switch between volume and scale snapping. Click on the keyboard to toggle scale selection mode. There are two buttons for transposing (&amp;lt;&amp;lt;, &amp;gt;&amp;gt;), 3 preset scales, and an invert button to get 3 more:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;Dim   Diminished 7th    // invert to get a whole-half scale
+Maj   Major scale       // invert to get pentatonic
+Who   Whole tone scale  // invert to get.. the other whole tone scale&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;Changing the scale does nothing to alter the existing SFX -- it is applied only when holding CTRL and drawing frequencies.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/scale_snapping.png&quot; alt=&quot;&quot; /&gt;
+&lt;h2&gt;A Little Music Theory&lt;/h2&gt;
+&lt;p&gt;What is a scale anyway? Very roughly speaking, it is a selection of notes that are chosen to have a particular character or mood when used together. You might already be familiar with the scale formed by all of the white notes on a piano (or using keys qwertyu in PICO-8): C Major. Hit the &lt;code&gt;Maj&lt;/code&gt; preset button to select this scale, and hold down CTRL to doodle a sound (spd:1) or melody (spd:16) in frequency mode.&lt;/p&gt;
+&lt;p&gt;Inverting the major scale (hit &lt;code&gt;Inv&lt;/code&gt;) gives an Eb minor pentatonic scale, which is another name for all of the black notes. Try doodling some shapes again, and see how different that sounds. I think pentatonic scales are the most useful for starting out with melodies and sound effects, with its bright, resonant sound. To get from Eb minor pentatonic back to the default C minor pentatonic scale, hit &lt;code&gt;&amp;lt;&amp;lt;&lt;/code&gt; 3 times to transpose down 3 semitones. Examples of major and pentatonic scales are given in the first 2 patterns:&lt;/p&gt;
+&lt;p&gt; &lt;iframe src=&quot;sfxp2.php?id=1_7&quot; width=&quot;402&quot; height=&quot;300&quot; style=&quot;border:none; overflow:hidden&quot; scrolling=&quot;no&quot; allow=&quot;autoplay&quot;&gt;&lt;/iframe&gt;&lt;a style=&quot;cursor:pointer; font-size:8pt&quot; 
+	onclick='
+ 		
+ 		var el = document.getElementById(&quot;sfxcode_1_7&quot;);
+
+ 		if (el.style.display == &quot;none&quot;)
+ 			el.style.display = &quot;&quot;;
+ 		else
+ 			el.style.display = &quot;none&quot;;
+ 		
+ 		microAjax(&quot;/bbs/sfxc/1_7.txt&quot;,
+				function (retdata){
+					var el = document.getElementById(&quot;sfxcode_1_7&quot;);
+					el.innerHTML = retdata;
+					el.focus();
+					el.select();
+				}
+			);
+ 	'&gt;
+
+ 	[sfx]
+
+	&lt;/a&gt;
+		&lt;textarea rows=3 class=lexinput id=&quot;sfxcode_1_7&quot; style=&quot;width:480px;background-color:#fed;display:none;overflow:hidden;
+	 	font-size:4pt;&quot;&gt;&lt;/textarea&gt;
+	&lt;/p&gt;
+&lt;p&gt;The other two scale presets also have their own distinctive character, with examples above in patterns 2..4. &lt;code&gt;Who&lt;/code&gt; for a wholetone scale (every second semitone -- pattern 2), gives a floating ethereal feeling. Good for things like &amp;quot;falling down a hole&amp;quot; or &amp;quot;found a secret level&amp;quot;. &lt;code&gt;Dim&lt;/code&gt; for a 4-note diminished 7th scale (every third semitone -- pattern 3) gives something more unresolved (&amp;quot;entering a hidden chamber&amp;quot;, or &amp;quot;a boss appears&amp;quot;). Inverting the diminished scale gives the whole-half diminished which has an even more mysterious quality that is more like &amp;quot;that lever triggered something but we don't know what it is yet&amp;quot;.&lt;/p&gt;
+&lt;p&gt;These are oversimplified and silly examples, but I hope it gives you an idea of the kind of things you can explore with scales! If you'd like to know more, I highly recommend &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=11292&quot;&gt; @Gruber&lt;/a&gt;'s &lt;a href=&quot;https://www.youtube.com/watch?v=Zg483HJ6rtM&amp;amp;list=PLur95ujyAigsqZR1aNTrVGAvXD7EqywdS&amp;amp;index=11&quot;&gt;tutorial series&lt;/a&gt; that has a lot of handy music theory weaved in and also &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=49583&quot;&gt; @bikibird&lt;/a&gt;'s &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=53972&quot;&gt;interactive music theory tutorials&lt;/a&gt;.&lt;/p&gt;
+&lt;h1&gt;Handheld Improvements&lt;/h1&gt;
+&lt;p&gt;With the rise of handheld devices like the &lt;a href=&quot;https://youtu.be/KTb6ik1Eb40?si=f2_pPYQOZdf9fUSC&amp;amp;t=2028&quot;&gt;RGB30&lt;/a&gt; and &lt;a href=&quot;https://www.youtube.com/watch?v=0ztXYZReSRw&quot;&gt;Miyoo Mini Plus&lt;/a&gt;, there are many more handheld users of PICO-8 now (welcome aboard!). 0.2.6 has a few adjustments to make life easier:&lt;/p&gt;
+&lt;h3&gt;Metadata Mending&lt;/h3&gt;
+&lt;p&gt;When favouriting a bbs cart in 0.2.5g using the typical RGB30 / MM+ configuration, it was showing up as a local file with no metadata (blue cart icon instead of orange). Not a huge problem, but those carts can not show their full title, author and lose the ability to auto-update and find similar carts.&lt;/p&gt;
+&lt;p&gt;0.2.6 fixes that bug, and also deals with those carts by pinging the bbs for metadata when they are opened. So to &amp;quot;mend&amp;quot; such a bbs cartridge that has a blue label in the favourites list, just open it once while wifi is enabled.&lt;/p&gt;
+&lt;h3&gt;merge_joysticks&lt;/h3&gt;
+&lt;p&gt;This is an option in config.txt, that treats the first n controllers as if they were a single merged controller. This is useful in situations where you want to use the built-in buttons on a handheld device, but then later plug in a controller (e.g. when you connect it to a TV), but want that controller to also be used for the same player. To set up PICO-8 for such a system, use &lt;code&gt;merge_joysticks 2&lt;/code&gt; in config.txt.&lt;/p&gt;
+&lt;h3&gt;Shutdown from Options&lt;/h3&gt;
+&lt;p&gt;You can now close PICO-8 from the options menu while playing a game. This is handy for devices that do not have a 'kill app' option / button combination. Previously it was necessary to first exit to splore, then open a cartridge menu and use the options menu from there.&lt;/p&gt;
+&lt;h1&gt;Miscellaneous&lt;/h1&gt;
+&lt;h3&gt;Mac Universal Binaries&lt;/h3&gt;
+&lt;p&gt;PICO-8 now ships with native support for Apple silicon, as well as intel versions bundled as a universal binary. The exporters produce executables in that same universal format. To do this, I had to bump the minimum required MacOS to 10.8. I know there are still a few of you out there using PICO-8 on older Macs that will otherwise become doorstops. I don't have a good solution for this yet, but later on I'll look at setting up a legacy build system for such machines if there is sufficient demand.&lt;/p&gt;
+&lt;h3&gt;Menuitem Button Filtering&lt;/h3&gt;
+&lt;p&gt;By default, pause menu items creating using menuitem() respond to any button press, including left and right. This is handy in some situations (toggle buttons) but annoying or dangerous in others (clear game data). menuitem() can now take a bit mask in the high bits of the first parameter, indicating which button presses to ignore. Bits 0x100 and 0x200 mean LEFT and RIGHT, so if you can ignore those button presses with:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;menuitem(0x301, &amp;quot;option 1&amp;quot;, my_callback)&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;h3&gt;Improved Search&lt;/h3&gt;
+&lt;p&gt;The search box in splore and on the bbs now returns more sensible results. Posts are sorted by number of stars, so if you type in &amp;quot;celeste&amp;quot;, the first two results will be the original Celeste and Celeste 2. Imagine that! As a side-effect hack, you can search for &amp;quot; &amp;quot; and get an all-time highest starred cartridges list.&lt;/p&gt;
+&lt;p&gt;While working on search and scanning the BBS for preprocessor breakage, I made this collage of the 14 pages of featured cartridges that are now available (out of around 18k published carts). W00t! \o/&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/bbs_14pages_half.jpg&quot; alt=&quot;&quot; /&gt;
+&lt;h3&gt;Preprocessor Removal&lt;/h3&gt;
+&lt;p&gt;This is an internal change, but worth mentioning. 0.2.6 no longer uses a preprocessor at all (thanks to z8lua), so all of the code is running through a (modified) Lua 5.2 implementation as-is. Most of this happened in 0.2.5*, but there were a few leftover language features like short form print (using ?) and number parsing. 0.2.6 now also allows the use of &amp;quot;do&amp;quot; instead of &amp;quot;then&amp;quot; in if statements, which is something the preprocessor allowed (by accident!) and a number of early carts use it. There is a small amount of breakage of older carts that have things like unclosed or otherwise ill-formed comments that shouldn't be accepted. For those types of cases, I'm gradually working through older carts to make stealth fixes where needed. At this point the vast majority of existing carts should run as expected -- please do let me know if you see something weird that isn't a syntax error, which I can scan the BBS for automatically.&lt;/p&gt;
+&lt;h3&gt;Socials&lt;/h3&gt;
+&lt;p&gt;There are 2 new social usernames addable to your BBS profile: &lt;a href=&quot;https://twitch.tv&quot;&gt;twitch.tv&lt;/a&gt;, and &lt;a href=&quot;https://bsky.app&quot;&gt;bluesky&lt;/a&gt; which is now open for signups without an invite. My social network of choice is still the fediverse / mastodon, but I think bluesky has the potential to coexist and be a nice place in the future ~ especially if they end up supporting gifs.&lt;/p&gt;
+&lt;p&gt;-&amp;gt; &lt;a href=&quot;https://www.lexaloffle.com/settings.php&quot;&gt;Add social handles to your profile&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;-&amp;gt; &lt;a href=&quot;https://www.lexaloffle.com/bbs/superblog.php?suggest_follows=bluesky&quot;&gt;Find other lexaloffle users on bluesky / twitch&lt;/a&gt;&lt;/p&gt;
+&lt;h1&gt;Changelog&lt;/h1&gt;
+&lt;p&gt;&lt;div&gt;&lt;div&gt;&lt;input type=&quot;button&quot; value=&quot; Show &quot; onClick=&quot;if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';		this.innerText = ''; this.value = ' Hide '; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = ' Show '; }&quot;&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;display: none;&quot;&gt;&lt;br /&gt;
+v0.2.6b&lt;/p&gt;
+&lt;p&gt;Added: 2 more players worth of mappable keyboard controls in config.txt (button_keys)&lt;br /&gt;
+Changed: finished removing preprocessor; was causing e.g. &amp;quot;function --[[oops]]f() end&amp;quot;&lt;br /&gt;
+Changed: &amp;quot;do&amp;quot; can be used instead of &amp;quot;then&amp;quot; // a bunch of older carts were able to do this via preprocessor&lt;br /&gt;
+Changed: removed CTRL-O as a way to open the cpu profiler so that custom devkit carts can use it&lt;br /&gt;
+Fixed: When bbs carts folder is inside root_path, opening favourite while offline clobbers item metadata&lt;br /&gt;
+Fixed: Missing metadata for favourited carts; bbs is pinged to grab metadata and splore item is mended on play&lt;br /&gt;
+Fixed: save() / export() called from headless script on existing file only overwrites every second file&lt;br /&gt;
+Fixed: pasting music pattern data does not recreate sfx instruments that do not already exist in target cart&lt;br /&gt;
+Fixed: Format string when exporting .wav is unstable / insecure&lt;br /&gt;
+Fixed: bad block scope caused by nested short forms e.g. if (1)?&amp;quot;foo&amp;quot; // #dinkykong, /bbs/?tid=140066&lt;br /&gt;
+Fixed: &amp;gt;&amp;gt;&amp;lt;=, &amp;lt;&amp;lt;&amp;gt;= operators missing (from 0.2.5d)&lt;br /&gt;
+Fixed: atan2(1, 0x8000) returns 0.25 (should be 0.75)&lt;br /&gt;
+Fixed: audio crackling on Miyoo Mini Plus (regression in 0.2.6, but unreleased)&lt;/p&gt;
+&lt;p&gt;v0.2.6&lt;/p&gt;
+&lt;p&gt;Added: Custom waveform instruments&lt;br /&gt;
+Added: Configurable scales in music editor (for using ctrl to snap to scale)&lt;br /&gt;
+Added: Inverted draw operations&lt;br /&gt;
+Added: Video and spritesheet memory addresses can be mapped to 0x8000, 0xa000, 0xc000, or 0xe000&lt;br /&gt;
+Added: stat(111): same as stat(109) except returns a higher value on web to overfill audio and reduce crackle&lt;br /&gt;
+Added: menuitem(0x300|index, ...) ignores left and right button presses. 0x7000 to ignore X/O/MENU.&lt;br /&gt;
+Added: config.txt &amp;quot;capture_timestamps 1&amp;quot; to use timestamps as suffix in screen/video capture filenames&lt;br /&gt;
+Added: (Mac) Universal binaries, also generated when exporting&lt;br /&gt;
+Added: (Mac) Updated to SDL2 2.28.5 (-&amp;gt; minimum MacOS version is now 10.7)&lt;br /&gt;
+Added: config.txt:merge_joysticks to map n controllers to a player (e.g. to plug a gamepad into a handheld)&lt;br /&gt;
+Added: config.txt:use_wget to use wget for downloads instead of libcurl (wget must be installed)&lt;br /&gt;
+Added: SHUTDOWN PICO-8 from the options menu while running a cartridge in -splore mode&lt;br /&gt;
+Added: Preserve window position and size when switching to and from fullscreen mode&lt;br /&gt;
+Changed: ADD(TBL, X, NIL) now behaves the same as ADD(TBL, X) (used to produce an out of bounds error)&lt;br /&gt;
+Improved: Moved internal globals out of top level to improve vm perf on carts with no _draw()&lt;br /&gt;
+Improved: Boot time and memory usage reduced on low end machines&lt;br /&gt;
+Fixed: 0x808 audio produces buzz on web browsers that mix at 48000MHz (ref: #rp8, #waterflakes)&lt;br /&gt;
+Fixed: When bbs carts folder is inside root_path, favourited carts show up as local files without titles&lt;br /&gt;
+Fixed: (from 0.2.5d) compound operators (a+=1) cost more than their expanded equivalents (a=a+1)&lt;br /&gt;
+Fixed: cstore out of range when storing to self while running a bbs cart causes segfault&lt;br /&gt;
+Fixed: tab complete on non-existant directory adds garbage to commandline&lt;br /&gt;
+Fixed: can not navigate songs patterns with -/+ when pattern is empty&lt;br /&gt;
+Fixed: backspace/del removing cart from favourites list even when inside the fold-out cartridge menu&lt;/p&gt;
+&lt;p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;That's all for now -- I'll catch you in a couple of weeks with a &lt;a href=&quot;https://www.picotron.net&quot;&gt;new machine&lt;/a&gt;!&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=140421</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=140421</guid>
+	<pubDate>Wed, 28 Feb 2024 13:33:08 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Elf Curling</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=139154#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_elf_curling-2.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=139154#p&quot;&gt;
+			Elf Curling&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=139154#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;A wee game for the the 2023 Holiday Bundle: &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=55407&quot;&gt;https://www.lexaloffle.com/bbs/?tid=55407&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;It is 2 player, but if you'd like to play around with both teams, you can enable 'hotseat' mode in the pause menu which allows using the same controls for both teams.&lt;/p&gt;
+&lt;p&gt;The goal is to get as many curling stones inside or even barely touching the red (5 points) and blue (2 points) circles, counted at the end of the match. Each elf is assigned a fixed amount of time to do whatever they like, including jumping on stones, riding them around, and pushing around the opponents' curling stones or players.&lt;/p&gt;
+&lt;p&gt;There are no points awarded for having elves in the circles at the end of the match -- it is just about the stones, for a maximum of 15 points. The last elf has the last-move advantage, but only 7 seconds instead of 10. The first 2 elves get 15 seconds each. Players can decide who goes first with a game of real-world rock paper scissors, and the first player to press X goes first.&lt;/p&gt;
+&lt;p&gt;Controls: [O] (z on the keyboard) to jump, dpad/cursors to skate around.&lt;br /&gt;
+Both elves and stones start curling when they are spinning fast enough.&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=55482</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=55482</guid>
+	<pubDate>Mon, 25 Dec 2023 18:32:07 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Loom Valley</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=135203#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_lv-2.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=135203#p&quot;&gt;
+			loom valley&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=135203#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;X to accelerate -- try to stay on the ground to maintain speed!&lt;/p&gt;
+&lt;p&gt;This is a 1022 byte cartridge made for the &lt;a href=&quot;https://itch.io/jam/pico-1k-2023&quot;&gt;pico-1k jam&lt;/a&gt;, but while I was commenting it I found a bunch of unused junk, so now it is 999 bytes compressed :) (see the code in tab 1, minified by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=29645&quot;&gt; @thisismypassword&lt;/a&gt;'s excellent &lt;a href=&quot;https://thisismypassport.github.io/shrinko8&quot;&gt;Shrinko8&lt;/a&gt; )&lt;/p&gt;
+&lt;p&gt;pico1k entry page: &lt;a href=&quot;https://itch.io/jam/pico-1k-2023/rate/2289420&quot;&gt;https://itch.io/jam/pico-1k-2023/rate/2289420&lt;/a&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=54397</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=54397</guid>
+	<pubDate>Sun, 01 Oct 2023 10:54:00 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Fill Pattern Catalogue</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=130531#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_fillp_cat-2.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=130531#p&quot;&gt;
+			fill pattern catalogue&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=130531#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;This is a little tool for viewing all possible 4x4 fill patterns, after removing duplicates which are the same pattern inverted, translated, rotated, or flipped in x/y/diagonally. There are 65536 possible raw fill patterns (1 &amp;lt;&amp;lt; 16), but only 433 unique patterns once &amp;quot;equivalent&amp;quot; ones have been discarded.&lt;/p&gt;
+&lt;p&gt;To use a fill pattern that you like, prefix it with &amp;quot;0x&amp;quot; (it is a hexadecimal number) and pass it fillp():&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;fillp(0x95a6)
+circfill(64,64,40,0xacd)
+fillp() -- reset
+&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;Press UP and DOWN to browse the catalogue, [X] to invert and [O] (z/c) to hide the info bar.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/fillp_cat2_3.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;I don't know if there is a &lt;a href=&quot;https://en.wikipedia.org/wiki/Burnside%27s_lemma&quot;&gt;more efficient&lt;/a&gt; way to calculate groups (or the &lt;a href=&quot;https://math.stackexchange.com/questions/2506511/applying-burnsides-lemma-to-translations&quot;&gt;number of groups&lt;/a&gt;) for these &lt;a href=&quot;https://en.wikipedia.org/wiki/Equivalence_relation&quot;&gt;equivalence relations&lt;/a&gt;, but PICO-8 is more than fast enough to brute force it, so that's what this cartridge does! For each 16-bit fill pattern, its group id (the &amp;quot;orbit&amp;quot;) is calculated by applying every combination of transformation and returning the lowest result. If that value not already found in the list of patterns, it is added.&lt;/p&gt;
+&lt;p&gt;I was able to take a few shortcuts though -- for example, calculating 90 degree rotations is not necessary, because for every orientation there is a combinations of flipping in x, y and through the diagonal (transpose) that is equivalent to that rotation.&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=52986</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=52986</guid>
+	<pubDate>Mon, 05 Jun 2023 09:02:44 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Picotron Playground (Part II)</title>
+            <description>
+&lt;p&gt;Hey All! I've been trucking on some Picotron stuff a bit lately, and I've added a lot of it to the current build of Picotron Playground which you can play around with in your browser here:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=playground&quot;&gt;https://www.lexaloffle.com/picotron.php?page=playground&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;A quick recap for some context: &lt;a href=&quot;https://www.picotron.net&quot;&gt;Picotron&lt;/a&gt; is a fantasy workstation that aims to be extremely &lt;a href=&quot;/picotron.php?page=faq&quot;&gt;hackable and flexible&lt;/a&gt;. It is not quite in production yet, but an experimental web version &lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=playground&quot;&gt;is available&lt;/a&gt; ~ that's what &amp;quot;Picotron Playground&amp;quot; is. The desktop version of Picotron, with built-in dev tools + HTML exporter are planned for &lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=roadmap&quot;&gt;later this year&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For more background, see also: &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=50923&quot;&gt;Part I: The release thread&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Code Editor&lt;/h2&gt;
+&lt;p&gt;The code editor is now implemented as a GUI component that anyone can embed in their own programs. This will make it easier to create things like bespoke programming toys and scriptable level editing tools. Have a look at /demos/proggy.p64 to see how this works (although, that api might change a little later). It is still janky, but now janky in a more powerful way!&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/159_proggy_sand.png&quot; alt=&quot;&quot; /&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;cd /demos
+load proggy.p64
+--&amp;gt; CTRL-R&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;Click a button to load each snippet, and type for live changes. For example try copying and pasting the 'paint' snippet into the bottom of 'decay' or 'sand'.&lt;/p&gt;
+&lt;p&gt;Side note: proggy.p64 has multiple tabs open when you load it-- each of these is a running a separate process (edit /system/tools/code.lua). This way, tools can focus on having a single file open, and let the WM handle having multiple files open in a unified way.&lt;/p&gt;
+&lt;h2&gt;Palette&lt;/h2&gt;
+&lt;p&gt;The palette has changed a little since v7, and I think possibly this will be the finished Picotron system palette. 16 is a smidgen duller, 23~26 are slightly brighter, and 30 is now a much brighter magenta. I don't know if anyone has gone very deep into the palette yet, but here's the new version for reference:&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;https://www.lexaloffle.com/dl/wip/picotron_pal_wip_v4.png&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;It is possible to set RGB values for the palette in Picotron, but windowed applications will need to lean heavily on the default 32 colour palette, and I think it will often be used as a starting point for building other palettes.&lt;/p&gt;
+&lt;h2&gt;Graphics API&lt;/h2&gt;
+&lt;p&gt;The graphics pipeline design document now including a step-by-step summary of how a pixel is drawn (near the end): &lt;a href=&quot;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html&quot;&gt;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;Indexed Display Palette&lt;/h3&gt;
+&lt;p&gt;v.8 now includes an indexed display palette (64 bytes starting from 0x5480) similar to PICO-8's one. It defaults to an identity palette (0, 1, 2..) and so has no effect. The display palette provides an easier way to do palette swaps &amp;amp; cycles etc at the end of each frame without having to mess around with the RGB display palette.&lt;/p&gt;
+&lt;h3&gt;Separate Target Mask for Shapes&lt;/h3&gt;
+&lt;p&gt;Shape drawing functions (circfill etc) now get their own separate target_mask at 0x550b that defaults to 0. The target mask is applied to whatever value is already in pixel to be drawn over, so 0 means &amp;quot;don't care about what is already there&amp;quot;. There are two reasons for this:&lt;/p&gt;
+&lt;p&gt;The first is that the default behaviour when drawing colour 0 is now for it to be drawn solid, while sprites can at the same time be drawn with transparency for colour 0. This is much more intuitive and also matches PICO-8's behaviour.&lt;/p&gt;
+&lt;p&gt;The second reason is that drawing horizontal spans can be optimized when not caring about what colour values are being drawn over: when target_mask is 0, each output value is only a function of the draw colour(s) and fill pattern. I've reduced the (fantasy) cpu cost in this case by 50% and can likely reduce it further later after optimising that code path.&lt;/p&gt;
+&lt;h3&gt;Default Colour Table Stencil Bit Values&lt;/h3&gt;
+&lt;p&gt;The behaviour of pal() and palt() have been changed to make it easier to set (and ignore) stencil bits:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html#Colour_Tables&quot;&gt;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html#Colour_Tables&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;(near the end of that section)&lt;/p&gt;
+&lt;h3&gt;Setting palette entries&lt;/h3&gt;
+&lt;p&gt;Instead of poking, you can use pal(1, 0xrrggbb, 2) to set rgb palette entries.&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;pal(1,0xff0000,2) -- too red
+circfill(200,100,50,1)&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;It can also take a table of entries like PICO-8:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;pal({0xff0000,0x00ff00,0x0000ff},2)
+for i=1,3 do circfill(200 + i*50,100,20,i) end&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;h2&gt;PODs&lt;/h2&gt;
+&lt;p&gt;PODs (Picotron Object Data) are strings that store the contents of Lua values, sort of like JSON. They're used for many things internally, but none of them are very relevant to Picotron Playground (yet?). v.8 includes some improvements to the POD format, and the result is that it will eventually possible to store images, maps and other data very quickly, with reasonable compression built in -- straight from the Lua object to disk and back again. If you're curious, you can find some details here:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/dl/docs/picotron_pod.html&quot;&gt;https://www.lexaloffle.com/dl/docs/picotron_pod.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Trivia: since the start of Lexaloffle I've been working with .pod files, generated by my in-house editing multitool called Poido (from &amp;quot;Pointy Dough&amp;quot; because it includes a low-poly modeller, but I use it mostly for bitmap editing and palette design). I thought that with Picotron I'd finally be free of pod files, but it turned out to be the most fitting name once again!&lt;/p&gt;
+&lt;p&gt;One thing you can try: paste this POD into the code editor and hit enter a couple of times to get an embedded image (that as legal lua source code returns the scrawled star sprite that is being shown in the editor).&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;--[[pod_type=&amp;quot;image&amp;quot;]]unpod(&amp;quot;b64:bHo0AO4AAAD8AAAAcXB4dQBAAAAEANABAAAAAwTw0B8d8C0uAwCwLD7wK17wKW7wKH4DAPEBJ57wJa7wJL7wI87wI97wIgMA_UEh7vAg-gHwCn6w-gLwCr5w-gPwCf4AMP4VcP4ogP4lsP4kwP4i4P4g8AH_HvAC-h3wBP4b8Ab_GPAJ-hbwCv4V8Az_FPAN-hPwDv4S8A-_EQQAABQAAAQA8CMN-gIwzvAN-gBgvvAN7oCu8AzuoJ7wC97QjvALvvACbvALjvAGXvAKfvAIXvAJfvAKXgkA8BEMXvAIPvAPTvAHPvARPvAHLvATLvAHHvAVDvAvDvD-gw==&amp;quot;)&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;It is a userdata object compressed (first with RLE encoding and then with lz4) and then re-encoded back into a text-friendly form as base-64. Whenever you copy an object in Picotron (like a sprite or section of map), it will be encoded like this for easy sharing between programs and other users.&lt;/p&gt;
+&lt;p&gt;You might also notice some .info.pod files lying around -- these are used to store per-folder metadata but will eventually be hidden. Per-file metadata is stored within the pod format itself.&lt;/p&gt;
+&lt;h2&gt;Other Stuff&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Proper CPU model -- infinite loops won't bring the system down, and each frame, the available CPU is shared around each process.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;64-bit pokes: you can use poke8 / peek8 and the new peek operator *&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;aliasing can be implemented by mounting files -- &amp;quot;ls&amp;quot; is now aliased as &amp;quot;dir&amp;quot;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;see /demos/stencil.p64 for an example of using stencil bits&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;try out rnd_blend and/or stretch at the start of /demos/chonky.p64&lt;/li&gt;
+&lt;/ul&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=52692</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=52692</guid>
+	<pubDate>Fri, 12 May 2023 10:53:12 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Time For Lunch</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=129209#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_tfl-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=129209#p&quot;&gt;
+			Time For Lunch&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=129209#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;Here's an orange and some sandwiches for The Wizard. Use the dpad (or cursors) to control the owl, and watch out for castle creatures. Also, take care of the basket ~~ if it hits a wall too hard, it might smash. Good luck!&lt;/p&gt;
+&lt;p&gt;This is a short game made for Ludum Dare vol.53&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ldjam.com/events/ludum-dare/53/$366108&quot;&gt;https://ldjam.com/events/ludum-dare/53/$366108&lt;/a&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=52576</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=52576</guid>
+	<pubDate>Mon, 01 May 2023 00:34:00 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Lovebyte 2023 Intros</title>
+            <description>
+&lt;p&gt;It's &lt;a href=&quot;https://lovebyte.party/&quot;&gt;Lovebyte&lt;/a&gt; this weekend, and I made a couple of size-coded intros for it. First up is an invite to another &lt;a href=&quot;https://en.wikipedia.org/wiki/Demoscene&quot;&gt;demoscene&lt;/a&gt; party: &lt;a href=&quot;https://sessions.frontl1ne.net/&quot;&gt;SESSIONS in C4 LAN 2023 SPRING&lt;/a&gt;,  taking place in Shizuoka / Japan end of April. This one is 512 bytes, around 100 of which are for the music (don't wait for the drop!): &lt;/p&gt;
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_sessions_2023-0.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			sessions 2023 invitro&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;I also tried a bunch of 64 byte intros based on poking semi-structured patterns into ram that could double as audio and visual data. This is the one that I submitted to the 64 byte compo:&lt;/p&gt;
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_attack_on_venus-0.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			attack_on_venus&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;t=9::_::i=t^4
+poke(i,51&amp;amp;(t*(i&amp;gt;&amp;gt;9)*(i%64)/&amp;hearts;))
+t+=1/&amp;hearts;
+sfx(i)goto _&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;Here's a variation that has more of a horror feeling:&lt;/p&gt;
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_forest_horror-0.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			forest_horror&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=125754#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;t=19::_::i=t^4
+poke(i,
+0xdb&amp;amp;(t*(i&amp;gt;&amp;gt;7)*(i%64)/&amp;hearts;))
+t+=1/&amp;hearts;
+sfx(i)goto _
+&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;If you want to try these in a browser, you can copy and paste them into &lt;a href=&quot;https://www.pico-8-edu.com&quot;&gt;PICO-8 Education Edition&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I didn't have time to make 128 byte &amp;amp; 256 byte entries, which happen to be the two compos that have their own dedicated fantasy console sections! But I'll definitely be back next year -- it's great to have a whole party focused on size-limited prods, and that is inspiring so many great pieces of work. There are more events happening tonight (Sunday, UTC) and you can catch them &lt;a href=&quot;https://www.twitch.tv/lovebytedemoparty&quot;&gt;live on twitch&lt;/a&gt; or archived &lt;a href=&quot;https://www.youtube.com/@Lovebytedemoparty&quot;&gt;on youtube&lt;/a&gt;. You can find a schedule on the &lt;a href=&quot;https://lovebyte.party&quot;&gt;lovebyte website&lt;/a&gt;. Good luck to those taking part tonight! &amp;lt;3&lt;/p&gt;
+&lt;p&gt;&lt;object width=&quot;640&quot; height=&quot;400&quot;&gt;&lt;param name=&quot;movie&quot; value=&quot;https://www.youtube.com/v/jQgp5tHx3t4&amp;hl=en&amp;fs=1&amp;rel=0&quot;&gt;&lt;/param&gt;&lt;param name=&quot;allowFullScreen&quot; value=&quot;true&quot;&gt;&lt;/param&gt;&lt;param name=&quot;allowscriptaccess&quot; value=&quot;always&quot;&gt;&lt;/param&gt;&lt;embed src=&quot;https://www.youtube.com/v/jQgp5tHx3t4&amp;hl=en&amp;fs=1&amp;rel=0&quot; type=&quot;application/x-shockwave-flash&quot; allowscriptaccess=&quot;always&quot; allowfullscreen=&quot;true&quot; width=&quot;640&quot; height=&quot;400&quot;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=51606</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=51606</guid>
+	<pubDate>Sun, 12 Feb 2023 13:21:08 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>PICO-8 0.2.5g</title>
+            <description>
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/pico8_025f.gif&quot; width=384 height=384 alt=&quot;&quot; /&gt;
+&lt;p&gt;More bugfixin'&lt;/p&gt;
+&lt;p&gt;PICO-8 &lt;span style=&quot;text-decoration: line-through;&quot;&gt;0.2.5f&lt;/span&gt; 0.2.5g is up now up on &lt;a href=&quot;https://www.lexaloffle.com/games.php?page=updates&quot;&gt;lexaloffle&lt;/a&gt;, &lt;a href=&quot;https://www.humblebundle.com/home/library&quot;&gt;Humble&lt;/a&gt;, &lt;a href=&quot;https://lexaloffle.itch.io/pico-8&quot;&gt;itch.io&lt;/a&gt;, and for &lt;a href=&quot;https://lexaloffle.com/bbs/?tid=34009&quot;&gt;PocketCHIP&lt;/a&gt; and web (&lt;a href=&quot;https://pico-8-edu.com&quot;&gt;Education Edition&lt;/a&gt;).&lt;/p&gt;
+&lt;h3&gt;v0.2.5g Changelog:&lt;/h3&gt;
+&lt;p&gt;Fixed: tonum(&amp;quot;123abc&amp;quot;) returns 123 (should return nothing) // also breaks split(). regression in 0.2.5f&lt;br /&gt;
+Fixed: draw_tabs not listed by CONFIG command&lt;/p&gt;
+&lt;h3&gt;v0.2.5f Changelog:&lt;/h3&gt;
+&lt;p&gt;Added: CONFIG DRAW_TABS 1 to show tab characters in code editor (previously required editing config.txt)&lt;br /&gt;
+Changed: tokenizer recognises long comments / string using [=&lt;em&gt;[ ]=&lt;/em&gt;] e.g. [==[ long string ]==]&lt;br /&gt;
+Changed: Nested long comments and strings no longer allowed&lt;br /&gt;
+Changed: x % 0 gives 0 (was x)&lt;br /&gt;
+Optimised: software blitter now faster when using PocketCHIP, windowed raspi or blit_method 1&lt;br /&gt;
+Fixed: infinite tokens exploit introduced in 0.2.5d (due to pre-processor changes)&lt;br /&gt;
+Fixed: &amp;gt;&amp;gt;&amp;gt;= operator is a NOP (bug introduced in 0.2.5d)&lt;br /&gt;
+Fixed: (raspi 32-bit) window not visible under Gameforce Chi / EmuELEC -- bug introduced in 0.2.5e&lt;br /&gt;
+Fixed: s=&amp;quot;x&amp;quot;..&amp;quot;=&amp;quot; counts as 4 tokens instead of 5&lt;br /&gt;
+Fixed: Running a cartridge containing &lt;em&gt;meta&lt;/em&gt; data prints a memory allocation warning to stdout&lt;br /&gt;
+Fixed: Code compressing to &amp;gt;= 32k reports size as (compressed_size &amp;amp; 0x7fff) resulting in corruped exports&lt;br /&gt;
+Fixed: stat(54) loops when left-most channel is looping (should return total played ticks on current pattern)&lt;br /&gt;
+Fixed: extcmd(&amp;quot;audio_rec&amp;quot;) maximum length is 2 minutes (meant to be 8 -- and now only applies to web)&lt;br /&gt;
+Fixed: Frog Home crashes because of (now unsupported) &amp;quot;local x+=..&amp;quot; form. // INSTALL_GAMES for fixed version&lt;br /&gt;
+Fixed: Starting P8SCII font height affects total line height even when no characters are printed in that font&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=51465</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=51465</guid>
+	<pubDate>Fri, 03 Feb 2023 20:29:16 UTC</pubDate>
+    </item>
+
+
+<item>
+            <title>Picotron Playground</title>
+            <description>
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/picotron_playground.gif&quot; alt=&quot;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;UPDATE: Part II Thread&lt;/strong&gt; &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=52692&quot;&gt;https://www.lexaloffle.com/bbs/?tid=52692&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;A new year, a new fantasy machine! &lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=playground&quot;&gt;Picotron Playground&lt;/a&gt; is an experimental web version of &lt;a href=&quot;https://www.picotron.net&quot;&gt;Picotron&lt;/a&gt;'s WIP runtime and API, bundled with a terminal and code editor in order to make some toy programs. You can read more about the goals of Picotron and its specifications in the FAQ:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=faq&quot;&gt;https://www.lexaloffle.com/picotron.php?page=faq&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Although I'm still mostly occupied with PICO-8 and Voxatron, I hope this will be a good way to chip away at the project and let future users try out the API in a low-stakes way before it is ready to go into production.&lt;/p&gt;
+&lt;p&gt;Launch Picotron Playground here:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=playground&quot;&gt;https://www.lexaloffle.com/picotron.php?page=playground&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Note: you'll need a US layout keyboard and &lt;strong&gt;there is no permanent storage&lt;/strong&gt;, although the clipboard does work if you want to store some snippets. Please work on anything larger than toy programs at your own risk!&lt;/p&gt;
+&lt;h3&gt;Running Demos&lt;/h3&gt;
+&lt;p&gt;Demo programs will appear (and probably disappear!) over time to try out various API functionality. At the moment they are mostly simple graphics demos that can be loaded via the terminal:&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;/$ cd /demos
+/demos$ ls
+/demos$ load dots&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;CTRL-R to run it.&lt;br /&gt;
+ESC ESC to get back into the editor&lt;br /&gt;
+CTRL-L clears the screen (important!)&lt;br /&gt;
+The &amp;quot;reset&amp;quot; command can be used to get the default palette back.&lt;/p&gt;
+&lt;h3&gt;Using the API&lt;/h3&gt;
+&lt;p&gt;The most interesting feature of Picotron's runtime is probably the gfx pipeline, which is documented here: &lt;a href=&quot;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html&quot;&gt;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you'd like a quick way to load sprites, try copying and pasting from PICO-8 gfx editor and pass that as a string to userdata():&lt;/p&gt;
+&lt;div&gt;
+				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
+				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
+				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+				&lt;td background=/gfx/code_bg0.png&gt;
+				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
+				padding-top:4px; padding-bottom:4px;
+				&quot;&gt;
+				&lt;pre&gt;my_sprite = userdata&amp;quot;[gfx ... /gfx]&amp;quot;
+spr(my_sprite, 100, 100)
+&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
+		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;There are some more examples of how to manipulate userdata in the &lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=faq&quot;&gt;FAQ&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;Limitations&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;There's no audio yet.&lt;/li&gt;
+&lt;li&gt;There is provisional cpu cycle counting, but it is incomplete and infinite loops will still crash your browser. You can get the cpu with stat(1), but it currently also includes cycles used by system processes. &lt;/li&gt;
+&lt;li&gt;Some of PICO-8's more forgiving behaviors do not not exist [yet?], including being able to divide by zero, and automatically converting floats to ints.&lt;/li&gt;
+&lt;li&gt;The code editor is still a bit janky. Sorry!&lt;/li&gt;
+&lt;li&gt;btn() works but just for a placeholder P1 6-button layout.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I think that's enough to poke around for now. If you have any questions please post them in this thread or ask me on &lt;a href=&quot;https://tinyurl.com/zepfedi&quot;&gt;mastodon&lt;/a&gt; as there isn't a Picotron sub-forum yet. I hope you enjoy it!&lt;/p&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=50923</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=50923</guid>
+	<pubDate>Sat, 31 Dec 2022 15:33:43 UTC</pubDate>
+    </item>
+
+</channel>
+</rss>
