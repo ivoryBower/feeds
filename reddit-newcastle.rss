@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 17:23:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:23:10 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Best croissants in Newy?</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1ys0u82/best_croissants_in_newy/</link>
+      <guid isPermaLink="false">reddit-1ys0u82</guid>
+      <pubDate>Wed, 23 Dec 2026 18:44:29 GMT</pubDate>
+    </item>
     <item>
       <title>XS pumpkin salad spices?</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yrpjnl/xs_pumpkin_salad_spices/</link>
@@ -143,12 +149,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yqibgk/play_newcastle_first_stream/</link>
       <guid isPermaLink="false">reddit-1yqibgk</guid>
       <pubDate>Mon, 21 Dec 2026 21:21:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>Newcastle and Lake Macquarie Suburbs to Watch in 2027</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yqftuu/newcastle_and_lake_macquarie_suburbs_to_watch_in/</link>
-      <guid isPermaLink="false">reddit-1yqftuu</guid>
-      <pubDate>Mon, 21 Dec 2026 19:38:55 GMT</pubDate>
     </item>
   </channel>
 </rss>
