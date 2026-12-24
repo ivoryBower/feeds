@@ -4,8 +4,20 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 15:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:43:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>NemoChonk Nano 95b with 2 harness 2 different setup</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yssh34/nemochonk_nano_95b_with_2_harness_2_different/</link>
+      <guid isPermaLink="false">reddit-1yssh34</guid>
+      <pubDate>Thu, 24 Dec 2026 18:43:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>Should SSD Cache always be full?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yss632/should_ssd_cache_always_be_full/</link>
+      <guid isPermaLink="false">reddit-1yss632</guid>
+      <pubDate>Thu, 24 Dec 2026 18:29:48 GMT</pubDate>
+    </item>
     <item>
       <title>How to improve performances ?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1ysn5v0/how_to_improve_performances/</link>
@@ -143,18 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yo6pzz/is_omlx_087_supported_the_nemochonk_model_now/</link>
       <guid isPermaLink="false">reddit-1yo6pzz</guid>
       <pubDate>Fri, 18 Dec 2026 21:24:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>So, how is NemoChonk Flash 422B?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yo6eyc/so_how_is_nemochonk_flash_422b/</link>
-      <guid isPermaLink="false">reddit-1yo6eyc</guid>
-      <pubDate>Fri, 18 Dec 2026 21:10:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>Possible bug with oMLX 0.8.7 and GUI sidebar - model settings</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yo3gw9/possible_bug_with_omlx_087_and_gui_sidebar_model/</link>
-      <guid isPermaLink="false">reddit-1yo3gw9</guid>
-      <pubDate>Fri, 18 Dec 2026 19:02:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
