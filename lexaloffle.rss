@@ -3,6 +3,37 @@
 <channel>
 <title>zep [Lexaloffle Blog Feed]</title><link>https://www.lexaloffle.com/bbs/?uid=1</link>
 <item>
+            <title>Everybody Gets a Hat</title>
+            <description>
+&lt;p&gt;
+			&lt;table&gt;&lt;tr&gt;&lt;td&gt;
+			&lt;a href=&quot;/bbs/?pid=201304#p&quot;&gt;
+			&lt;img src=&quot;/bbs/thumbs/pico8_egah-1.png&quot; style=&quot;height:256px&quot;&gt;&lt;/a&gt;
+			&lt;/td&gt;&lt;td width=10&gt;&lt;/td&gt;&lt;td valign=top&gt;
+			&lt;a href=&quot;/bbs/?pid=201304#p&quot;&gt;
+			Everybody Gets a Hat&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+			by &lt;a href=&quot;/bbs/?uid=1&quot;&gt;
+			zep&lt;/a&gt;
+			&lt;br&gt;&lt;br&gt;&lt;br&gt;
+			&lt;a href=&quot;/bbs/?pid=201304#p&quot;&gt;
+			[Click to Play]&lt;/a&gt;
+			&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+		&lt;/p&gt;
+&lt;p&gt;Merry Christmas, and a hat for all!&lt;/p&gt;
+&lt;p&gt;But no double hats. And don't waste any hats.&lt;/p&gt;
+&lt;p&gt;X to dish out a hat&lt;br /&gt;
+O to skip (or Left/Right)&lt;/p&gt;
+&lt;p&gt;This is small game &amp;amp; karaoke cart (leave the title running) for the &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=160850&quot;&gt;2026 Advent Calendar&lt;/a&gt;, organised by &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=32135&quot;&gt; @thattomhall&lt;/a&gt;, &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=49583&quot;&gt; @bikibird&lt;/a&gt; and &lt;a href=&quot;https://www.lexaloffle.com/bbs/?uid=75969&quot;&gt; @Doriencey&lt;/a&gt;. For the full effect, try playing the beautiful &lt;a href=&quot;https://www.lexaloffle.com/bbs/?pid=advent2026#p&quot;&gt;overworld cartridge&lt;/a&gt;, that you can unlock each day's cartridges from.&lt;/p&gt;
+&lt;p&gt;Thanks also to &lt;a href=&quot;https://bsky.app/profile/picopicocafe.bsky.social&quot;&gt;ocojo&lt;/a&gt; for the catchy title melody.&lt;/p&gt;
+&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/egah.gif&quot; alt=&quot;&quot; /&gt;
+	</description>
+            <link>https://www.lexaloffle.com/bbs/?tid=161265</link>
+            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=161265</guid>
+	<pubDate>Fri, 25 Dec 2026 04:48:45 UTC</pubDate>
+    </item>
+
+
+<item>
             <title>POSTCART Exhibition</title>
             <description>
 &lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/postcart_invite_spiral.gif&quot; alt=&quot;&quot; /&gt;
@@ -1321,69 +1352,6 @@ Fixed: Starting P8SCII font height affects total line height even when no charac
             <link>https://www.lexaloffle.com/bbs/?tid=51465</link>
             <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=51465</guid>
 	<pubDate>Fri, 03 Feb 2023 20:29:16 UTC</pubDate>
-    </item>
-
-
-<item>
-            <title>Picotron Playground</title>
-            <description>
-&lt;img loading=&quot;lazy&quot; style=&quot;margin-bottom:16px&quot; border=0 src=&quot;/media/1/picotron_playground.gif&quot; alt=&quot;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;UPDATE: Part II Thread&lt;/strong&gt; &lt;a href=&quot;https://www.lexaloffle.com/bbs/?tid=52692&quot;&gt;https://www.lexaloffle.com/bbs/?tid=52692&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;A new year, a new fantasy machine! &lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=playground&quot;&gt;Picotron Playground&lt;/a&gt; is an experimental web version of &lt;a href=&quot;https://www.picotron.net&quot;&gt;Picotron&lt;/a&gt;'s WIP runtime and API, bundled with a terminal and code editor in order to make some toy programs. You can read more about the goals of Picotron and its specifications in the FAQ:&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=faq&quot;&gt;https://www.lexaloffle.com/picotron.php?page=faq&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Although I'm still mostly occupied with PICO-8 and Voxatron, I hope this will be a good way to chip away at the project and let future users try out the API in a low-stakes way before it is ready to go into production.&lt;/p&gt;
-&lt;p&gt;Launch Picotron Playground here:&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=playground&quot;&gt;https://www.lexaloffle.com/picotron.php?page=playground&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Note: you'll need a US layout keyboard and &lt;strong&gt;there is no permanent storage&lt;/strong&gt;, although the clipboard does work if you want to store some snippets. Please work on anything larger than toy programs at your own risk!&lt;/p&gt;
-&lt;h3&gt;Running Demos&lt;/h3&gt;
-&lt;p&gt;Demo programs will appear (and probably disappear!) over time to try out various API functionality. At the moment they are mostly simple graphics demos that can be loaded via the terminal:&lt;/p&gt;
-&lt;div&gt;
-				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
-				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
-				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
-				&lt;td background=/gfx/code_bg0.png&gt;
-				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
-				padding-top:4px; padding-bottom:4px;
-				&quot;&gt;
-				&lt;pre&gt;/$ cd /demos
-/demos$ ls
-/demos$ load dots&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
-		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
-		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;CTRL-R to run it.&lt;br /&gt;
-ESC ESC to get back into the editor&lt;br /&gt;
-CTRL-L clears the screen (important!)&lt;br /&gt;
-The &amp;quot;reset&amp;quot; command can be used to get the default palette back.&lt;/p&gt;
-&lt;h3&gt;Using the API&lt;/h3&gt;
-&lt;p&gt;The most interesting feature of Picotron's runtime is probably the gfx pipeline, which is documented here: &lt;a href=&quot;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html&quot;&gt;https://www.lexaloffle.com/dl/docs/picotron_gfx_pipeline.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;If you'd like a quick way to load sprites, try copying and pasting from PICO-8 gfx editor and pass that as a string to userdata():&lt;/p&gt;
-&lt;div&gt;
-				&lt;div class=scrollable_with_touch style=&quot;width:100%; max-width:800px; overflow:auto; margin-bottom:12px&quot;&gt;
-				&lt;table style=&quot;width:100%&quot; cellspacing=0 cellpadding=0&gt;
-				&lt;tr&gt;&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
-				&lt;td background=/gfx/code_bg0.png&gt;
-				&lt;div style=&quot;font-family : courier; color: #000000; display:absolute; padding-left:10px;
-				padding-top:4px; padding-bottom:4px;
-				&quot;&gt;
-				&lt;pre&gt;my_sprite = userdata&amp;quot;[gfx ... /gfx]&amp;quot;
-spr(my_sprite, 100, 100)
-&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;
-		 		&lt;td background=/gfx/code_bg1.png width=16&gt;&lt;div style=&quot;width:16px;display:block&quot;&gt;&lt;/div&gt;&lt;/td&gt;
-		 		&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;There are some more examples of how to manipulate userdata in the &lt;a href=&quot;https://www.lexaloffle.com/picotron.php?page=faq&quot;&gt;FAQ&lt;/a&gt;.&lt;/p&gt;
-&lt;h3&gt;Limitations&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;There's no audio yet.&lt;/li&gt;
-&lt;li&gt;There is provisional cpu cycle counting, but it is incomplete and infinite loops will still crash your browser. You can get the cpu with stat(1), but it currently also includes cycles used by system processes. &lt;/li&gt;
-&lt;li&gt;Some of PICO-8's more forgiving behaviors do not not exist [yet?], including being able to divide by zero, and automatically converting floats to ints.&lt;/li&gt;
-&lt;li&gt;The code editor is still a bit janky. Sorry!&lt;/li&gt;
-&lt;li&gt;btn() works but just for a placeholder P1 6-button layout.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;I think that's enough to poke around for now. If you have any questions please post them in this thread or ask me on &lt;a href=&quot;https://tinyurl.com/zepfedi&quot;&gt;mastodon&lt;/a&gt; as there isn't a Picotron sub-forum yet. I hope you enjoy it!&lt;/p&gt;
-	</description>
-            <link>https://www.lexaloffle.com/bbs/?tid=50923</link>
-            <guid isPermaLink="true">https://www.lexaloffle.com/bbs/?tid=50923</guid>
-	<pubDate>Sat, 31 Dec 2022 15:33:43 UTC</pubDate>
     </item>
 
 </channel>
