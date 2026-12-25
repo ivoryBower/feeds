@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 03:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:43:08 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Hy4.1 Flash: loss at oQ4e and oQ6e</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yt3gpk/hy41_flash_loss_at_oq4e_and_oq6e/</link>
+      <guid isPermaLink="false">reddit-1yt3gpk</guid>
+      <pubDate>Fri, 25 Dec 2026 05:07:59 GMT</pubDate>
+    </item>
     <item>
       <title>NemoChonk Nano 95b with 2 harness 2 different setup</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yssh34/nemochonk_nano_95b_with_2_harness_2_different/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yolqe0/jundotomlx_daily_digest_20261218_0900_20261219/</link>
       <guid isPermaLink="false">reddit-1yolqe0</guid>
       <pubDate>Sat, 19 Dec 2026 11:32:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>Is Omlx 0.8.7 supported the NemoChonk model now?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yo6pzz/is_omlx_087_supported_the_nemochonk_model_now/</link>
-      <guid isPermaLink="false">reddit-1yo6pzz</guid>
-      <pubDate>Fri, 18 Dec 2026 21:24:38 GMT</pubDate>
     </item>
   </channel>
 </rss>
