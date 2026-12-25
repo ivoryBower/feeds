@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 07:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Looking for help choosing MAC for local LLM</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yt8dxr/looking_for_help_choosing_mac_for_local_llm/</link>
+      <guid isPermaLink="false">reddit-1yt8dxr</guid>
+      <pubDate>Fri, 25 Dec 2026 10:48:10 GMT</pubDate>
+    </item>
     <item>
       <title>Hy4.1 Flash: loss at oQ4e and oQ6e</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yt3gpk/hy41_flash_loss_at_oq4e_and_oq6e/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yosmi8/mixed_precision_mlx_quants_of_muse_glimmer_15_30b/</link>
       <guid isPermaLink="false">reddit-1yosmi8</guid>
       <pubDate>Sat, 19 Dec 2026 17:14:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>📌 Jundot/omlx — Daily Digest (2026-12-18 09:00 -&gt; 2026-12-19 09:00)</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yolqe0/jundotomlx_daily_digest_20261218_0900_20261219/</link>
-      <guid isPermaLink="false">reddit-1yolqe0</guid>
-      <pubDate>Sat, 19 Dec 2026 11:32:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
