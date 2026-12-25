@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:43:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Best Performance oMLX vs LM Studio MLX for M1 Max 64GB RAM?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1ytckaa/best_performance_omlx_vs_lm_studio_mlx_for_m1_max/</link>
+      <guid isPermaLink="false">reddit-1ytckaa</guid>
+      <pubDate>Fri, 25 Dec 2026 15:04:32 GMT</pubDate>
+    </item>
     <item>
       <title>Looking for help choosing MAC for local LLM</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yt8dxr/looking_for_help_choosing_mac_for_local_llm/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yow2ei/cowcatai_a_lightweight_native_ai_workspace_for/</link>
       <guid isPermaLink="false">reddit-1yow2ei</guid>
       <pubDate>Sat, 19 Dec 2026 19:47:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mixed precision MLX quants of Muse Glimmer 1.5 30B and NemoChonk 95B</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yosmi8/mixed_precision_mlx_quants_of_muse_glimmer_15_30b/</link>
-      <guid isPermaLink="false">reddit-1yosmi8</guid>
-      <pubDate>Sat, 19 Dec 2026 17:14:50 GMT</pubDate>
     </item>
   </channel>
 </rss>
