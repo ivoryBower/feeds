@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 17:23:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:23:08 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Anyone keen on paid social media and marketing work?</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yu7llq/anyone_keen_on_paid_social_media_and_marketing/</link>
+      <guid isPermaLink="false">reddit-1yu7llq</guid>
+      <pubDate>Sat, 26 Dec 2026 18:55:16 GMT</pubDate>
+    </item>
     <item>
       <title>Rock and indie music pubs and bars in newcastle</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yu3oqq/rock_and_indie_music_pubs_and_bars_in_newcastle/</link>
@@ -143,12 +149,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yt7v4k/rainy/</link>
       <guid isPermaLink="false">reddit-1yt7v4k</guid>
       <pubDate>Fri, 25 Dec 2026 10:11:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>does anyone need help scooping water out of their house or anything?</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yt7fxi/does_anyone_need_help_scooping_water_out_of_their/</link>
-      <guid isPermaLink="false">reddit-1yt7fxi</guid>
-      <pubDate>Fri, 25 Dec 2026 09:41:31 GMT</pubDate>
     </item>
   </channel>
 </rss>
