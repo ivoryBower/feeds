@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 11:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:43:08 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>What is your favourite model for security code reviews?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yu34td/what_is_your_favourite_model_for_security_code/</link>
+      <guid isPermaLink="false">reddit-1yu34td</guid>
+      <pubDate>Sat, 26 Dec 2026 15:39:50 GMT</pubDate>
+    </item>
     <item>
       <title>Muse Glimmer 1.5 30B + DFlash-2 on M2 Max (oMLX): Uncensored loses ~24% speed vs Official (44 vs 58 tok/s). Worth fine-tuning an uncensored DFlash-2 drafter, or skip it?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1ytxbjs/muse_glimmer_15_30b_dflash2_on_m2_max_omlx/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yp0gyo/nemochonknano95ba7bpreview_is_a_beast/</link>
       <guid isPermaLink="false">reddit-1yp0gyo</guid>
       <pubDate>Sat, 19 Dec 2026 23:17:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>Give my oMLX Gateway a try</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yoxqlq/give_my_omlx_gateway_a_try/</link>
-      <guid isPermaLink="false">reddit-1yoxqlq</guid>
-      <pubDate>Sat, 19 Dec 2026 21:04:16 GMT</pubDate>
     </item>
   </channel>
 </rss>
