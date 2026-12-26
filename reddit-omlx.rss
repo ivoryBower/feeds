@@ -4,8 +4,20 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 19:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:43:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>LLM Manager for handling your containers, models, GPU's and connection away from terminal</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yubat4/llm_manager_for_handling_your_containers_models/</link>
+      <guid isPermaLink="false">reddit-1yubat4</guid>
+      <pubDate>Sat, 26 Dec 2026 21:42:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>I don’t understand when to use Splash</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yua2ir/i_dont_understand_when_to_use_splash/</link>
+      <guid isPermaLink="false">reddit-1yua2ir</guid>
+      <pubDate>Sat, 26 Dec 2026 20:44:38 GMT</pubDate>
+    </item>
     <item>
       <title>SenseNova-Decision-4B support planned?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yu7am2/sensenovadecision4b_support_planned/</link>
@@ -17,12 +29,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yu34td/what_is_your_favourite_model_for_security_code/</link>
       <guid isPermaLink="false">reddit-1yu34td</guid>
       <pubDate>Sat, 26 Dec 2026 15:39:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Muse Glimmer 1.5 30B + DFlash-2 on M2 Max (oMLX): Uncensored loses ~24% speed vs Official (44 vs 58 tok/s). Worth fine-tuning an uncensored DFlash-2 drafter, or skip it?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ytxbjs/muse_glimmer_15_30b_dflash2_on_m2_max_omlx/</link>
-      <guid isPermaLink="false">reddit-1ytxbjs</guid>
-      <pubDate>Sat, 26 Dec 2026 10:13:00 GMT</pubDate>
     </item>
     <item>
       <title>Best Performance oMLX vs LM Studio MLX for M1 Max 64GB RAM?</title>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1ypb4bl/remote_access_with_router_level_vpn/</link>
       <guid isPermaLink="false">reddit-1ypb4bl</guid>
       <pubDate>Sun, 20 Dec 2026 09:42:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>I built an MLX trainer for ACE-Step LoRAs — faster on my M4 Max</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yp98yz/i_built_an_mlx_trainer_for_acestep_loras_faster/</link>
-      <guid isPermaLink="false">reddit-1yp98yz</guid>
-      <pubDate>Sun, 20 Dec 2026 07:37:34 GMT</pubDate>
     </item>
   </channel>
 </rss>
