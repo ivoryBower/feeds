@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 23:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:43:11 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Bot.dev vs. oMLX on an M2 Max: Why such a big difference in performance and thermals?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yui3fo/botdev_vs_omlx_on_an_m2_max_why_such_a_big/</link>
+      <guid isPermaLink="false">reddit-1yui3fo</guid>
+      <pubDate>Sun, 27 Dec 2026 03:19:11 GMT</pubDate>
+    </item>
     <item>
       <title>LLM Manager for handling your containers, models, GPU's and connection away from terminal</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yubat4/llm_manager_for_handling_your_containers_models/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1ypmgsj/i_built_an_mlx_trainer_for_acestep_loras_faster/</link>
       <guid isPermaLink="false">reddit-1ypmgsj</guid>
       <pubDate>Sun, 20 Dec 2026 19:11:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>Remote Access with Router level VPN</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ypb4bl/remote_access_with_router_level_vpn/</link>
-      <guid isPermaLink="false">reddit-1ypb4bl</guid>
-      <pubDate>Sun, 20 Dec 2026 09:42:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
