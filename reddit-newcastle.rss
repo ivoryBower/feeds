@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 13:23:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:23:11 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>To the disrespectful teenagers I encountered in Newcastle(Marketown west)</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yuuoj7/to_the_disrespectful_teenagers_i_encountered_in/</link>
+      <guid isPermaLink="false">reddit-1yuuoj7</guid>
+      <pubDate>Sun, 27 Dec 2026 15:14:05 GMT</pubDate>
+    </item>
     <item>
       <title>Places to make friends</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yur79o/places_to_make_friends/</link>
@@ -143,12 +149,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1ytrcu3/frangipani_need_cuttings_for_my_mum/</link>
       <guid isPermaLink="false">reddit-1ytrcu3</guid>
       <pubDate>Sat, 26 Dec 2026 03:57:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>Christmas Gifts</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1ytqop7/christmas_gifts/</link>
-      <guid isPermaLink="false">reddit-1ytqop7</guid>
-      <pubDate>Sat, 26 Dec 2026 03:18:36 GMT</pubDate>
     </item>
   </channel>
 </rss>
