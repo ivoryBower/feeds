@@ -4,8 +4,20 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 15:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:43:10 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Anyone running botdevhq/DeepSeek-V4.1-Flash-1214-MLX-256GB-v4?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yuysrg/anyone_running/</link>
+      <guid isPermaLink="false">reddit-1yuysrg</guid>
+      <pubDate>Sun, 27 Dec 2026 18:09:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>M1 Max 64gb</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yuxdy2/m1_max_64gb/</link>
+      <guid isPermaLink="false">reddit-1yuxdy2</guid>
+      <pubDate>Sun, 27 Dec 2026 17:10:06 GMT</pubDate>
+    </item>
     <item>
       <title>Bot.dev vs. oMLX on an M2 Max: Why such a big difference in performance and thermals?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yui3fo/botdev_vs_omlx_on_an_m2_max_why_such_a_big/</link>
@@ -143,18 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1ypruut/nemochonk_nano_is_very_impressive/</link>
       <guid isPermaLink="false">reddit-1ypruut</guid>
       <pubDate>Sun, 20 Dec 2026 23:18:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>I built an MLX trainer for ACE-Step LoRAs — faster on my M4 Max</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ypmgsj/i_built_an_mlx_trainer_for_acestep_loras_faster/</link>
-      <guid isPermaLink="false">reddit-1ypmgsj</guid>
-      <pubDate>Sun, 20 Dec 2026 19:11:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>Remote Access with Router level VPN</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ypb4bl/remote_access_with_router_level_vpn/</link>
-      <guid isPermaLink="false">reddit-1ypb4bl</guid>
-      <pubDate>Sun, 20 Dec 2026 09:42:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
