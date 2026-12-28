@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 21:04:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:23:10 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Air con install/repair recommendation</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yvx6xm/air_con_installrepair_recommendation/</link>
+      <guid isPermaLink="false">reddit-1yvx6xm</guid>
+      <pubDate>Mon, 28 Dec 2026 21:17:33 GMT</pubDate>
+    </item>
     <item>
       <title>Latham’s kitchens warners bay</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yvw2gy/lathams_kitchens_warners_bay/</link>
@@ -137,12 +143,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yupm5p/wreckerscash_for_cars_tow_available_near_morisset/</link>
       <guid isPermaLink="false">reddit-1yupm5p</guid>
       <pubDate>Sun, 27 Dec 2026 10:43:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>Why does it feel like hospitality jobs are harder to find in the Hunter region compared to North Queensland?</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yuk4e2/why_does_it_feel_like_hospitality_jobs_are_harder/</link>
-      <guid isPermaLink="false">reddit-1yuk4e2</guid>
-      <pubDate>Sun, 27 Dec 2026 05:09:55 GMT</pubDate>
     </item>
   </channel>
 </rss>
