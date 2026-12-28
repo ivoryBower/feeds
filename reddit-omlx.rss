@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 15:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:43:11 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Best uncensored Qwen4 model for OMLX on mac studio m5 max 128gb?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yvtcn9/best_uncensored_qwen4_model_for_omlx_on_mac/</link>
+      <guid isPermaLink="false">reddit-1yvtcn9</guid>
+      <pubDate>Mon, 28 Dec 2026 18:43:05 GMT</pubDate>
+    </item>
     <item>
       <title>📌 Jundot/omlx — Daily Digest (2026-12-27 09:03 -&gt; 2026-12-28 09:01)</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yvg2k2/jundotomlx_daily_digest_20261227_0903_20261228/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1ypzhcs/is_it_normal_for_omlx_to_write_10tb_ssd_a_week/</link>
       <guid isPermaLink="false">reddit-1ypzhcs</guid>
       <pubDate>Mon, 21 Dec 2026 06:01:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quant request:  GLM Steam (GLM 5.3 flash finetune) - in oq4h or oq4e</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ypv0e9/quant_request_glm_steam_glm_53_flash_finetune_in/</link>
-      <guid isPermaLink="false">reddit-1ypv0e9</guid>
-      <pubDate>Mon, 21 Dec 2026 01:56:29 GMT</pubDate>
     </item>
   </channel>
 </rss>
