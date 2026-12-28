@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 19:43:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:43:07 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Model for MacBook Pro m2 32GB</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yvw8ye/model_for_macbook_pro_m2_32gb/</link>
+      <guid isPermaLink="false">reddit-1yvw8ye</guid>
+      <pubDate>Mon, 28 Dec 2026 20:39:17 GMT</pubDate>
+    </item>
     <item>
       <title>Best uncensored Qwen4 model for OMLX on mac studio m5 max 128gb?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yvtcn9/best_uncensored_qwen4_model_for_omlx_on_mac/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yq5l85/recommended_local_model_for_day_to_day_coding/</link>
       <guid isPermaLink="false">reddit-1yq5l85</guid>
       <pubDate>Mon, 21 Dec 2026 12:22:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Is it normal for oMLX to write 10TB SSD a week?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ypzhcs/is_it_normal_for_omlx_to_write_10tb_ssd_a_week/</link>
-      <guid isPermaLink="false">reddit-1ypzhcs</guid>
-      <pubDate>Mon, 21 Dec 2026 06:01:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
