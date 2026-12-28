@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:43:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:04:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>📌 Jundot/omlx — Daily Digest (2026-12-27 09:03 -&gt; 2026-12-28 09:01)</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yvg2k2/jundotomlx_daily_digest_20261227_0903_20261228/</link>
+      <guid isPermaLink="false">reddit-1yvg2k2</guid>
+      <pubDate>Mon, 28 Dec 2026 08:03:23 GMT</pubDate>
+    </item>
     <item>
       <title>Anyone running botdevhq/DeepSeek-V4.1-Flash-1214-MLX-256GB-v4?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yuysrg/anyone_running/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1ypv0e9/quant_request_glm_steam_glm_53_flash_finetune_in/</link>
       <guid isPermaLink="false">reddit-1ypv0e9</guid>
       <pubDate>Mon, 21 Dec 2026 01:56:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>NemoChonk Nano is very impressive</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ypruut/nemochonk_nano_is_very_impressive/</link>
-      <guid isPermaLink="false">reddit-1ypruut</guid>
-      <pubDate>Sun, 20 Dec 2026 23:18:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
