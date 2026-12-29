@@ -4,8 +4,26 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 11:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:43:07 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Gemma 4 26B on an 8 GB M2 Air: 2.09 GB RAM, 5.17 tok/s with TurboFieldfare</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yweu0z/gemma_4_26b_on_an_8_gb_m2_air_209_gb_ram_517_toks/</link>
+      <guid isPermaLink="false">reddit-1yweu0z</guid>
+      <pubDate>Tue, 29 Dec 2026 12:27:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tested Qwen4 35B oQ4e vs oQ6e on my M5 Pro (64GB) using oMLX. Results with SSD N-gram Offload.</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1ywecna/tested_qwen4_35b_oq4e_vs_oq6e_on_my_m5_pro_64gb/</link>
+      <guid isPermaLink="false">reddit-1ywecna</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>Web Search - Searxng does not working</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1ywe44q/web_search_searxng_does_not_working/</link>
+      <guid isPermaLink="false">reddit-1ywe44q</guid>
+      <pubDate>Tue, 29 Dec 2026 11:47:53 GMT</pubDate>
+    </item>
     <item>
       <title>Ran Benchmarks for Qwen 4 and Mistral Nano on large repo.</title>
       <link>https://www.reddit.com/r/oMLX/comments/1ywad8v/ran_benchmarks_for_qwen_4_and_mistral_nano_on/</link>
@@ -137,24 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yradxw/m1_max_64gb_qwen_4_good_or_nah_trying_to_debunk/</link>
       <guid isPermaLink="false">reddit-1yradxw</guid>
       <pubDate>Tue, 22 Dec 2026 20:24:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mistral NemoChonk Nano 95B-A7B on M4 Max 128GB — oMLX oQ4e-MTP Benchmarks up to 200K Context</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yr1rug/mistral_nemochonk_nano_95ba7b_on_m4_max_128gb/</link>
-      <guid isPermaLink="false">reddit-1yr1rug</guid>
-      <pubDate>Tue, 22 Dec 2026 14:34:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pointer-Slot 解码（v1.2.1）：2MB FP32 指针头 + 169 MiB 纯 MLX 4 位边缘工具路由器（诚实报告 O(1) 前缀折叠和 0.3B 三种子方差的负面结果）</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yqv14n/pointerslot_解码v1212mb_fp32_指针头_169_mib_纯_mlx_4/</link>
-      <guid isPermaLink="false">reddit-1yqv14n</guid>
-      <pubDate>Tue, 22 Dec 2026 08:14:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>Got Muse Glimmer 1.5 30B running significantly faster on my Mac Mini with custom Metal kernels</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yqlp4i/got_muse_glimmer_15_30b_running_significantly/</link>
-      <guid isPermaLink="false">reddit-1yqlp4i</guid>
-      <pubDate>Mon, 21 Dec 2026 23:53:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
