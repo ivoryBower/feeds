@@ -4,8 +4,20 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 19:43:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:43:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Muse-Glimmer-1.5-30B-Uncensored-Lockstep (6-bit MLX): Fixed the blank-output freezes and cut 33% of think tokens while keeping weights untouched for DFlash-2</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1ywutn6/museglimmer1530buncensoredlockstep_6bit_mlx_fixed/</link>
+      <guid isPermaLink="false">reddit-1ywutn6</guid>
+      <pubDate>Tue, 29 Dec 2026 23:39:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 35B on a 16 GB Mac: 40 to 84 tok/s by reading experts from the SSD</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1ywq5wo/qwen4_35b_on_a_16_gb_mac_40_to_84_toks_by_reading/</link>
+      <guid isPermaLink="false">reddit-1ywq5wo</guid>
+      <pubDate>Tue, 29 Dec 2026 20:19:47 GMT</pubDate>
+    </item>
     <item>
       <title>Gemma 4 26B on an 8 GB M2 Air: 2.09 GB RAM, 5.17 tok/s with TurboFieldfare</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yweu0z/gemma_4_26b_on_an_8_gb_m2_air_209_gb_ram_517_toks/</link>
@@ -143,18 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yrdtvp/your_goto_guides/</link>
       <guid isPermaLink="false">reddit-1yrdtvp</guid>
       <pubDate>Tue, 22 Dec 2026 22:58:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>I mapped MoE routing in oMLX. Should every layer get the same cache size?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yrbz9e/i_mapped_moe_routing_in_omlx_should_every_layer/</link>
-      <guid isPermaLink="false">reddit-1yrbz9e</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>M1 MAX 64GB - QWEN 4? Good or Nah? Trying to debunk all myths about local ai and its capabilities</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yradxw/m1_max_64gb_qwen_4_good_or_nah_trying_to_debunk/</link>
-      <guid isPermaLink="false">reddit-1yradxw</guid>
-      <pubDate>Tue, 22 Dec 2026 20:24:23 GMT</pubDate>
     </item>
   </channel>
 </rss>
