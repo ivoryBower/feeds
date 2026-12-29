@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 09:23:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:23:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Bread man at Cameron Park</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1ywe80j/bread_man_at_cameron_park/</link>
+      <guid isPermaLink="false">reddit-1ywe80j</guid>
+      <pubDate>Tue, 29 Dec 2026 11:54:15 GMT</pubDate>
+    </item>
     <item>
       <title>Newy photowalk second annual summer event.</title>
       <link>https://www.reddit.com/r/newcastle/comments/1ywbhng/newy_photowalk_second_annual_summer_event/</link>
@@ -131,12 +137,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yvczd4/post_storm_leak/</link>
       <guid isPermaLink="false">reddit-1yvczd4</guid>
       <pubDate>Mon, 28 Dec 2026 05:06:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ol sweet tooth!</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yvadxv/ol_sweet_tooth/</link>
-      <guid isPermaLink="false">reddit-1yvadxv</guid>
-      <pubDate>Mon, 28 Dec 2026 02:51:15 GMT</pubDate>
     </item>
   </channel>
 </rss>
