@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:43:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:43:08 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Ran Benchmarks for Qwen 4 and Mistral Nano on large repo.</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1ywad8v/ran_benchmarks_for_qwen_4_and_mistral_nano_on/</link>
+      <guid isPermaLink="false">reddit-1ywad8v</guid>
+      <pubDate>Tue, 29 Dec 2026 07:59:30 GMT</pubDate>
+    </item>
     <item>
       <title>Model for MacBook Pro m2 32GB</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yvw8ye/model_for_macbook_pro_m2_32gb/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yqlp4i/got_muse_glimmer_15_30b_running_significantly/</link>
       <guid isPermaLink="false">reddit-1yqlp4i</guid>
       <pubDate>Mon, 21 Dec 2026 23:53:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>Recommended Local Model for day to day coding</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yq5l85/recommended_local_model_for_day_to_day_coding/</link>
-      <guid isPermaLink="false">reddit-1yq5l85</guid>
-      <pubDate>Mon, 21 Dec 2026 12:22:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
