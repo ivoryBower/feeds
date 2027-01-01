@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 15:43:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:43:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Best ~4 bit qwen4 mlx quant?</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yz27pn/best_4_bit_qwen4_mlx_quant/</link>
+      <guid isPermaLink="false">reddit-1yz27pn</guid>
+      <pubDate>Fri, 01 Jan 2027 19:14:09 GMT</pubDate>
+    </item>
     <item>
       <title>📌 Jundot/omlx — Daily Digest (2026-12-31 09:00 -&gt; 2027-01-01 09:00)</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yyv7ge/jundotomlx_daily_digest_20261231_0900_20270101/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yt3gpk/hy41_flash_loss_at_oq4e_and_oq6e/</link>
       <guid isPermaLink="false">reddit-1yt3gpk</guid>
       <pubDate>Fri, 25 Dec 2026 05:07:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>NemoChonk Nano 95b with 2 harness 2 different setup</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yssh34/nemochonk_nano_95b_with_2_harness_2_different/</link>
-      <guid isPermaLink="false">reddit-1yssh34</guid>
-      <pubDate>Thu, 24 Dec 2026 18:43:48 GMT</pubDate>
     </item>
   </channel>
 </rss>
