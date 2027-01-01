@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 19:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:43:08 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Le Chonk Under Splash and oMLX 0.8.10rc1</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yz6dqi/le_chonk_under_splash_and_omlx_0810rc1/</link>
+      <guid isPermaLink="false">reddit-1yz6dqi</guid>
+      <pubDate>Fri, 01 Jan 2027 22:14:13 GMT</pubDate>
+    </item>
     <item>
       <title>Best ~4 bit qwen4 mlx quant?</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yz27pn/best_4_bit_qwen4_mlx_quant/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yt8dxr/looking_for_help_choosing_mac_for_local_llm/</link>
       <guid isPermaLink="false">reddit-1yt8dxr</guid>
       <pubDate>Fri, 25 Dec 2026 10:48:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hy4.1 Flash: loss at oQ4e and oQ6e</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yt3gpk/hy41_flash_loss_at_oq4e_and_oq6e/</link>
-      <guid isPermaLink="false">reddit-1yt3gpk</guid>
-      <pubDate>Fri, 25 Dec 2026 05:07:59 GMT</pubDate>
     </item>
   </channel>
 </rss>
