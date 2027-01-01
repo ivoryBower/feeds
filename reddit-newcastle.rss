@@ -4,8 +4,32 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 09:23:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:23:10 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>previous post</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yytfmw/previous_post/</link>
+      <guid isPermaLink="false">reddit-1yytfmw</guid>
+      <pubDate>Fri, 01 Jan 2027 12:33:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Best steak dinner in Newcastle for a date night ?</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yyt4s8/best_steak_dinner_in_newcastle_for_a_date_night/</link>
+      <guid isPermaLink="false">reddit-1yyt4s8</guid>
+      <pubDate>Fri, 01 Jan 2027 12:14:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>Help Moving</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yysigp/help_moving/</link>
+      <guid isPermaLink="false">reddit-1yysigp</guid>
+      <pubDate>Fri, 01 Jan 2027 11:36:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Weeping Willow Trees</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yyrrsf/weeping_willow_trees/</link>
+      <guid isPermaLink="false">reddit-1yyrrsf</guid>
+      <pubDate>Fri, 01 Jan 2027 10:48:19 GMT</pubDate>
+    </item>
     <item>
       <title>Everyone ready for Easter?</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yypj69/everyone_ready_for_easter/</link>
@@ -119,24 +143,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yxif01/anybody_else_had_issues_with_norco_milk_going_off/</link>
       <guid isPermaLink="false">reddit-1yxif01</guid>
       <pubDate>Wed, 30 Dec 2026 19:03:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tactical Police raid @ Watkins Street housing commission? 👀</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yx888g/tactical_police_raid_watkins_street_housing/</link>
-      <guid isPermaLink="false">reddit-1yxd8gb</guid>
-      <pubDate>Wed, 30 Dec 2026 15:39:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>No power in Birmingham Gardens!!??</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yx85b8/no_power_in_birmingham_gardens/</link>
-      <guid isPermaLink="false">reddit-1yx85b8</guid>
-      <pubDate>Wed, 30 Dec 2026 11:39:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vacating tenant guilt</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yx77b5/vacating_tenant_guilt/</link>
-      <guid isPermaLink="false">reddit-1yx77b5</guid>
-      <pubDate>Wed, 30 Dec 2026 10:43:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
