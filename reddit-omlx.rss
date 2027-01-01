@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 11:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:43:11 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>📌 Jundot/omlx — Daily Digest (2026-12-31 09:00 -&gt; 2027-01-01 09:00)</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yyv7ge/jundotomlx_daily_digest_20261231_0900_20270101/</link>
+      <guid isPermaLink="false">reddit-1yyv7ge</guid>
+      <pubDate>Fri, 01 Jan 2027 14:10:10 GMT</pubDate>
+    </item>
     <item>
       <title>Cai Zefan, the Chinese researcher who claimed to have completely solved the KV Cache challenge, has officially open-sourced LastKV</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yylfo6/cai_zefan_the_chinese_researcher_who_claimed_to/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yssh34/nemochonk_nano_95b_with_2_harness_2_different/</link>
       <guid isPermaLink="false">reddit-1yssh34</guid>
       <pubDate>Thu, 24 Dec 2026 18:43:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>Should SSD Cache always be full?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yss632/should_ssd_cache_always_be_full/</link>
-      <guid isPermaLink="false">reddit-1yss632</guid>
-      <pubDate>Thu, 24 Dec 2026 18:29:48 GMT</pubDate>
     </item>
   </channel>
 </rss>
