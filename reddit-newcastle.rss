@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 01:23:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:23:09 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Skin Kandy Voucher?</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yylv0z/skin_kandy_voucher/</link>
+      <guid isPermaLink="false">reddit-1yylv0z</guid>
+      <pubDate>Fri, 01 Jan 2027 04:21:51 GMT</pubDate>
+    </item>
     <item>
       <title>RDT</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yyh5f2/rdt/</link>
@@ -131,12 +137,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yx6mlg/solo_resourses_driver/</link>
       <guid isPermaLink="false">reddit-1yx6mlg</guid>
       <pubDate>Wed, 30 Dec 2026 10:07:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>Uber eats delivery guilt!</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yx6it8/uber_eats_delivery_guilt/</link>
-      <guid isPermaLink="false">reddit-1yx6it8</guid>
-      <pubDate>Wed, 30 Dec 2026 10:00:51 GMT</pubDate>
     </item>
   </channel>
 </rss>
