@@ -4,8 +4,14 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 03:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:43:14 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Cai Zefan, the Chinese researcher who claimed to have completely solved the KV Cache challenge, has officially open-sourced LastKV</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yylfo6/cai_zefan_the_chinese_researcher_who_claimed_to/</link>
+      <guid isPermaLink="false">reddit-1yylfo6</guid>
+      <pubDate>Fri, 01 Jan 2027 03:55:28 GMT</pubDate>
+    </item>
     <item>
       <title>📌 Jundot/omlx — Daily Digest (2026-12-30 09:00 -&gt; 2026-12-31 09:00)</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yy1fy7/jundotomlx_daily_digest_20261230_0900_20261231/</link>
@@ -149,12 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yss632/should_ssd_cache_always_be_full/</link>
       <guid isPermaLink="false">reddit-1yss632</guid>
       <pubDate>Thu, 24 Dec 2026 18:29:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>How to improve performances ?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ysn5v0/how_to_improve_performances/</link>
-      <guid isPermaLink="false">reddit-1ysn5v0</guid>
-      <pubDate>Thu, 24 Dec 2026 14:40:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
