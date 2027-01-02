@@ -4,8 +4,20 @@
     <title>r/omlx (new posts)</title>
     <link>https://www.reddit.com/r/omlx/new/</link>
     <description>Self-hosted mirror of r/omlx new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 15:43:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:43:11 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Holiday Model Roundup (Qwen4 v NemoChunk v Muse Glimmer)</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yztgg3/holiday_model_roundup_qwen4_v_nemochunk_v_muse/</link>
+      <guid isPermaLink="false">reddit-1yztgg3</guid>
+      <pubDate>Sat, 02 Jan 2027 18:03:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Who needs an M5? Accelerating prefill on M1–M4 with the Neural Engine</title>
+      <link>https://www.reddit.com/r/oMLX/comments/1yzqvx9/who_needs_an_m5_accelerating_prefill_on_m1m4_with/</link>
+      <guid isPermaLink="false">reddit-1yzqvx9</guid>
+      <pubDate>Sat, 02 Jan 2027 16:19:19 GMT</pubDate>
+    </item>
     <item>
       <title>Models to run with M5 Ultra 256Gb with 0.8.10rc , January 2027 Benchmarks.</title>
       <link>https://www.reddit.com/r/oMLX/comments/1yzlf2e/models_to_run_with_m5_ultra_256gb_with_0810rc/</link>
@@ -143,18 +155,6 @@
       <link>https://www.reddit.com/r/oMLX/comments/1yu7am2/sensenovadecision4b_support_planned/</link>
       <guid isPermaLink="false">reddit-1yu7am2</guid>
       <pubDate>Sat, 26 Dec 2026 18:41:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>What is your favourite model for security code reviews?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1yu34td/what_is_your_favourite_model_for_security_code/</link>
-      <guid isPermaLink="false">reddit-1yu34td</guid>
-      <pubDate>Sat, 26 Dec 2026 15:39:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Best Performance oMLX vs LM Studio MLX for M1 Max 64GB RAM?</title>
-      <link>https://www.reddit.com/r/oMLX/comments/1ytckaa/best_performance_omlx_vs_lm_studio_mlx_for_m1_max/</link>
-      <guid isPermaLink="false">reddit-1ytckaa</guid>
-      <pubDate>Fri, 25 Dec 2026 15:04:32 GMT</pubDate>
     </item>
   </channel>
 </rss>
