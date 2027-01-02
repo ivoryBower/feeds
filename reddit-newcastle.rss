@@ -4,8 +4,14 @@
     <title>r/newcastle (new posts)</title>
     <link>https://www.reddit.com/r/newcastle/new/</link>
     <description>Self-hosted mirror of r/newcastle new posts (Reddit RSS retired 2026-11-13). Refreshed twice daily.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 05:23:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:23:08 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Gardeners unite</title>
+      <link>https://www.reddit.com/r/newcastle/comments/1yzixed/gardeners_unite/</link>
+      <guid isPermaLink="false">reddit-1yzixed</guid>
+      <pubDate>Sat, 02 Jan 2027 09:17:55 GMT</pubDate>
+    </item>
     <item>
       <title>Newcastle Jets Offside</title>
       <link>https://www.reddit.com/r/newcastle/comments/1yzdukd/newcastle_jets_offside/</link>
@@ -131,12 +137,6 @@
       <link>https://www.reddit.com/r/newcastle/comments/1yxxf37/fireworks/</link>
       <guid isPermaLink="false">reddit-1yxxf37</guid>
       <pubDate>Thu, 31 Dec 2026 06:45:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>What time are we starting our lawn mowers tomorrow?</title>
-      <link>https://www.reddit.com/r/newcastle/comments/1yxvjkp/what_time_are_we_starting_our_lawn_mowers_tomorrow/</link>
-      <guid isPermaLink="false">reddit-1yxvjkp</guid>
-      <pubDate>Thu, 31 Dec 2026 05:01:37 GMT</pubDate>
     </item>
   </channel>
 </rss>
